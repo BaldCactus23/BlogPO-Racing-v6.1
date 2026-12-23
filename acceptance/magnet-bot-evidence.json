@@ -1,0 +1,319 @@
+{
+  "seed": 1000,
+  "viewport": {
+    "width": 360,
+    "height": 800
+  },
+  "records": [
+    {
+      "lap": 1,
+      "magnetId": "magnet-1",
+      "owner": "sky",
+      "target": "lilac",
+      "trafficId": "traffic-2",
+      "model": "taxi",
+      "before": {
+        "action": {
+          "id": "magnet-1",
+          "owner": "sky",
+          "target": "lilac",
+          "trafficId": "traffic-2",
+          "phase": "warning",
+          "timer": 0.8166666666666661,
+          "fixedX": 3.05,
+          "startX": -2.4982927221417364,
+          "eventLogged": true
+        },
+        "traffic": {
+          "id": "traffic-2",
+          "model": "taxi",
+          "color": 16764732,
+          "s": 189.77739856961037,
+          "previousS": 189.5460041514393,
+          "x": -2.4995790042034387,
+          "previousX": -2.499523534119743,
+          "vx": -0.0033282050217350624,
+          "targetX": -2.4999719825573266,
+          "speed": 13.675671892240644,
+          "targetSpeed": 13.675671892240644,
+          "cruiseSpeed": 13.675671892240644,
+          "pendingX": null,
+          "width": 1.84,
+          "length": 4.35,
+          "wheelRadius": 0.33,
+          "wheelSpin": 290.234541120031,
+          "indicator": 1.833333333333334,
+          "warning": 0.8333333333333328,
+          "maneuverId": "magnet-1",
+          "contactCooldowns": {},
+          "aiPhase": 17.870403702836484
+        },
+        "frame": {
+          "file": "magnet-bot-lap-1-warning.png",
+          "time": 6.9999999999999805,
+          "playerS": 146.70025233390427,
+          "lap": 1
+        }
+      },
+      "middle": {
+        "action": {
+          "id": "magnet-1",
+          "owner": "sky",
+          "target": "lilac",
+          "trafficId": "traffic-2",
+          "phase": "moving",
+          "timer": 0.8166666666666661,
+          "fixedX": 3.05,
+          "startX": -2.4999712878796427,
+          "eventLogged": true
+        },
+        "traffic": {
+          "id": "traffic-2",
+          "model": "taxi",
+          "color": 16764732,
+          "s": 203.65662778624272,
+          "previousS": 203.42794262059616,
+          "x": -2.1205272356721543,
+          "previousX": -2.157193902338821,
+          "vx": 2.2,
+          "targetX": 3.05,
+          "speed": 13.675671892240644,
+          "targetSpeed": 13.675671892240644,
+          "cruiseSpeed": 13.675671892240644,
+          "pendingX": null,
+          "width": 1.84,
+          "length": 4.35,
+          "wheelRadius": 0.33,
+          "wheelSpin": 332.29281147346234,
+          "indicator": 0.8333333333333364,
+          "warning": 0,
+          "maneuverId": "magnet-1",
+          "contactCooldowns": {},
+          "aiPhase": 17.870403702836484
+        },
+        "frame": {
+          "file": "magnet-bot-lap-1-moving.png",
+          "time": 7.999999999999977,
+          "playerS": 179.70750194396774,
+          "lap": 1
+        }
+      },
+      "after": {
+        "action": {
+          "id": "magnet-1",
+          "owner": "sky",
+          "target": "lilac",
+          "trafficId": "traffic-2",
+          "phase": "done",
+          "timer": -1.394717674685353e-15,
+          "fixedX": 3.05,
+          "startX": -2.4999712878796427,
+          "eventLogged": true
+        },
+        "traffic": {
+          "id": "traffic-2",
+          "model": "taxi",
+          "color": 16764732,
+          "s": 216.42280164699102,
+          "previousS": 216.22096922953244,
+          "x": 0.5808075514473031,
+          "previousX": 0.5441408847806365,
+          "vx": 2.2,
+          "targetX": 3.05,
+          "speed": 12.00389064364658,
+          "targetSpeed": 13.675671892240644,
+          "cruiseSpeed": 13.675671892240644,
+          "pendingX": null,
+          "width": 1.84,
+          "length": 4.35,
+          "wheelRadius": 0.33,
+          "wheelSpin": 370.9781868090638,
+          "indicator": 0,
+          "warning": 0,
+          "maneuverId": null,
+          "contactCooldowns": {
+            "gold|traffic-2": 0,
+            "mint|traffic-2": 0.3999999999999994,
+            "rose|traffic-2": 0.7
+          },
+          "aiPhase": 17.870403702836484
+        },
+        "frame": {
+          "file": "magnet-bot-lap-1-done.png",
+          "time": 9.000000000000027,
+          "playerS": 212.23280164699102,
+          "lap": 1
+        }
+      },
+      "deltaX": 3.0791002735890394
+    },
+    {
+      "lap": 2,
+      "magnetId": "magnet-4",
+      "owner": "gold",
+      "target": "mint",
+      "trafficId": "traffic-6",
+      "model": "icecream",
+      "before": {
+        "action": {
+          "id": "magnet-4",
+          "owner": "gold",
+          "target": "mint",
+          "trafficId": "traffic-6",
+          "phase": "warning",
+          "timer": 0.883333333333333,
+          "fixedX": 2.0961493565089975,
+          "startX": 0.10757077010348319,
+          "eventLogged": true
+        },
+        "traffic": {
+          "id": "traffic-6",
+          "model": "icecream",
+          "color": 16773586,
+          "s": 1081.502298958853,
+          "previousS": 1081.2972036429614,
+          "x": 0.10757077010348319,
+          "previousX": 0.10757077010348319,
+          "vx": -2.2799222827123753e-16,
+          "targetX": 0.10757077010348315,
+          "speed": 12.312746499209995,
+          "targetSpeed": 12.285803755372763,
+          "cruiseSpeed": 17.168627082603052,
+          "pendingX": null,
+          "width": 2.04,
+          "length": 4.2,
+          "wheelRadius": 0.37,
+          "wheelSpin": 1558.1143215104155,
+          "indicator": 1.9000000000000004,
+          "warning": 0.8999999999999997,
+          "maneuverId": "magnet-4",
+          "contactCooldowns": {},
+          "aiPhase": 8.230930691119283
+        },
+        "frame": {
+          "file": "magnet-bot-lap-2-warning.png",
+          "time": 35.49999999999927,
+          "playerS": 963.5860338965981,
+          "lap": 2
+        }
+      },
+      "middle": {
+        "action": {
+          "id": "magnet-4",
+          "owner": "gold",
+          "target": "mint",
+          "trafficId": "traffic-6",
+          "phase": "moving",
+          "timer": 0.883333333333333,
+          "fixedX": 2.0961493565089975,
+          "startX": 0.10757077010348319,
+          "eventLogged": true
+        },
+        "traffic": {
+          "id": "traffic-6",
+          "model": "icecream",
+          "color": 16773586,
+          "s": 1093.7798217661175,
+          "previousS": 1093.5785820361048,
+          "x": 0.340348547881261,
+          "previousX": 0.30368188121459433,
+          "vx": 2.2,
+          "targetX": 2.0961493565089975,
+          "speed": 12.29912817804731,
+          "targetSpeed": 12.285803755372763,
+          "cruiseSpeed": 17.168627082603052,
+          "pendingX": null,
+          "width": 2.04,
+          "length": 4.2,
+          "wheelRadius": 0.37,
+          "wheelSpin": 1591.2968155841047,
+          "indicator": 0.9000000000000032,
+          "warning": 0,
+          "maneuverId": "magnet-4",
+          "contactCooldowns": {},
+          "aiPhase": 8.230930691119283
+        },
+        "frame": {
+          "file": "magnet-bot-lap-2-moving.png",
+          "time": 36.49999999999921,
+          "playerS": 992.9710656807256,
+          "lap": 2
+        }
+      },
+      "after": {
+        "action": {
+          "id": "magnet-4",
+          "owner": "gold",
+          "target": "mint",
+          "trafficId": "traffic-6",
+          "phase": "done",
+          "timer": -1.394717674685353e-15,
+          "fixedX": 2.0961493565089975,
+          "startX": 0.10757077010348319,
+          "eventLogged": true
+        },
+        "traffic": {
+          "id": "traffic-6",
+          "model": "icecream",
+          "color": 16773586,
+          "s": 1105.906273376038,
+          "previousS": 1105.6972213809343,
+          "x": 2.0725379328986513,
+          "previousX": 2.0692254047244365,
+          "vx": 0.1987516904528835,
+          "targetX": 2.0961493565089975,
+          "speed": 12.7529733572311,
+          "targetSpeed": 17.168627082603052,
+          "cruiseSpeed": 17.168627082603052,
+          "pendingX": null,
+          "width": 2.04,
+          "length": 4.2,
+          "wheelRadius": 0.37,
+          "wheelSpin": 1624.071009124428,
+          "indicator": 0,
+          "warning": 0,
+          "maneuverId": null,
+          "contactCooldowns": {},
+          "aiPhase": 8.230930691119283
+        },
+        "frame": {
+          "file": "magnet-bot-lap-2-done.png",
+          "time": 37.499999999999154,
+          "playerS": 1022.977435275124,
+          "lap": 2
+        }
+      },
+      "deltaX": 1.9649671627951681
+    }
+  ],
+  "candidates": [
+    {
+      "id": "magnet-1",
+      "lap": 1,
+      "phase": "warning",
+      "owner": "sky",
+      "target": "lilac",
+      "trafficId": "traffic-2",
+      "distance": 43.077146235706095
+    },
+    {
+      "id": "magnet-3",
+      "lap": 1,
+      "phase": "warning",
+      "owner": "mint",
+      "target": "gold",
+      "trafficId": "traffic-4",
+      "distance": 64.657328126783
+    },
+    {
+      "id": "magnet-4",
+      "lap": 2,
+      "phase": "warning",
+      "owner": "gold",
+      "target": "mint",
+      "trafficId": "traffic-6",
+      "distance": 117.91626506225498
+    }
+  ],
+  "errors": []
+}

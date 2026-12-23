@@ -1,0 +1,344 @@
+{
+  "images": {
+    "cars/rose/-12": {
+      "src": "assets/cars/rose/-12.png",
+      "width": 620,
+      "height": 397,
+      "anchor": [
+        0.5,
+        0.912479
+      ],
+      "bytes": 255163
+    },
+    "cars/rose/-6": {
+      "src": "assets/cars/rose/-6.png",
+      "width": 620,
+      "height": 397,
+      "anchor": [
+        0.5,
+        0.912479
+      ],
+      "bytes": 236303
+    },
+    "cars/rose/0": {
+      "src": "assets/cars/rose/0.png",
+      "width": 620,
+      "height": 397,
+      "anchor": [
+        0.5,
+        0.912479
+      ],
+      "bytes": 227427
+    },
+    "cars/rose/6": {
+      "src": "assets/cars/rose/6.png",
+      "width": 620,
+      "height": 397,
+      "anchor": [
+        0.5,
+        0.912479
+      ],
+      "bytes": 234477
+    },
+    "cars/rose/12": {
+      "src": "assets/cars/rose/12.png",
+      "width": 620,
+      "height": 397,
+      "anchor": [
+        0.5,
+        0.912479
+      ],
+      "bytes": 250206
+    },
+    "cars/gold/-10": {
+      "src": "assets/cars/gold/-10.png",
+      "width": 360,
+      "height": 246,
+      "anchor": [
+        0.5,
+        0.923372
+      ],
+      "bytes": 85184
+    },
+    "cars/gold/0": {
+      "src": "assets/cars/gold/0.png",
+      "width": 360,
+      "height": 246,
+      "anchor": [
+        0.5,
+        0.923372
+      ],
+      "bytes": 74557
+    },
+    "cars/gold/10": {
+      "src": "assets/cars/gold/10.png",
+      "width": 360,
+      "height": 246,
+      "anchor": [
+        0.5,
+        0.923372
+      ],
+      "bytes": 82661
+    },
+    "cars/mint/-10": {
+      "src": "assets/cars/mint/-10.png",
+      "width": 360,
+      "height": 299,
+      "anchor": [
+        0.5,
+        0.935835
+      ],
+      "bytes": 86149
+    },
+    "cars/mint/0": {
+      "src": "assets/cars/mint/0.png",
+      "width": 360,
+      "height": 299,
+      "anchor": [
+        0.5,
+        0.935835
+      ],
+      "bytes": 79165
+    },
+    "cars/mint/10": {
+      "src": "assets/cars/mint/10.png",
+      "width": 360,
+      "height": 299,
+      "anchor": [
+        0.5,
+        0.935835
+      ],
+      "bytes": 87213
+    },
+    "cars/lilac/-10": {
+      "src": "assets/cars/lilac/-10.png",
+      "width": 360,
+      "height": 272,
+      "anchor": [
+        0.5,
+        0.931017
+      ],
+      "bytes": 78910
+    },
+    "cars/lilac/0": {
+      "src": "assets/cars/lilac/0.png",
+      "width": 360,
+      "height": 272,
+      "anchor": [
+        0.5,
+        0.931017
+      ],
+      "bytes": 75530
+    },
+    "cars/lilac/10": {
+      "src": "assets/cars/lilac/10.png",
+      "width": 360,
+      "height": 272,
+      "anchor": [
+        0.5,
+        0.931017
+      ],
+      "bytes": 79790
+    },
+    "cars/sky/-10": {
+      "src": "assets/cars/sky/-10.png",
+      "width": 360,
+      "height": 248,
+      "anchor": [
+        0.5,
+        0.898266
+      ],
+      "bytes": 76819
+    },
+    "cars/sky/0": {
+      "src": "assets/cars/sky/0.png",
+      "width": 360,
+      "height": 248,
+      "anchor": [
+        0.5,
+        0.898266
+      ],
+      "bytes": 68027
+    },
+    "cars/sky/10": {
+      "src": "assets/cars/sky/10.png",
+      "width": 360,
+      "height": 248,
+      "anchor": [
+        0.5,
+        0.898266
+      ],
+      "bytes": 77130
+    },
+    "traffic/van/-10": {
+      "src": "assets/traffic/van/-10.png",
+      "width": 400,
+      "height": 432,
+      "anchor": [
+        0.507937,
+        0.956013
+      ],
+      "bytes": 133904
+    },
+    "traffic/van/0": {
+      "src": "assets/traffic/van/0.png",
+      "width": 400,
+      "height": 432,
+      "anchor": [
+        0.507937,
+        0.956013
+      ],
+      "bytes": 121405
+    },
+    "traffic/van/10": {
+      "src": "assets/traffic/van/10.png",
+      "width": 400,
+      "height": 432,
+      "anchor": [
+        0.507937,
+        0.956013
+      ],
+      "bytes": 132023
+    },
+    "pickups/gift": {
+      "src": "assets/pickups/gift.png",
+      "width": 280,
+      "height": 257,
+      "anchor": [
+        0.499925,
+        1.020465
+      ],
+      "bytes": 74298
+    },
+    "pickups/gift_base": {
+      "src": "assets/pickups/gift_base.png",
+      "width": 273,
+      "height": 228,
+      "anchor": [
+        0.499919,
+        1.023285
+      ],
+      "bytes": 50149
+    },
+    "pickups/gift_lid": {
+      "src": "assets/pickups/gift_lid.png",
+      "width": 280,
+      "height": 164,
+      "anchor": [
+        0.499925,
+        1.599143
+      ],
+      "bytes": 43746
+    },
+    "pickups/gift_open": {
+      "src": "assets/pickups/gift_open.png",
+      "width": 280,
+      "height": 339,
+      "anchor": [
+        0.495689,
+        0.868785
+      ],
+      "bytes": 92320
+    },
+    "track/cafe": {
+      "src": "assets/track/cafe.png",
+      "width": 640,
+      "height": 659,
+      "anchor": [
+        0.491767,
+        0.834298
+      ],
+      "bytes": 303398
+    },
+    "track/lemon_tree": {
+      "src": "assets/track/lemon_tree.png",
+      "width": 345,
+      "height": 442,
+      "anchor": [
+        0.524638,
+        0.985645
+      ],
+      "bytes": 96526
+    },
+    "track/balustrade": {
+      "src": "assets/track/balustrade.png",
+      "width": 495,
+      "height": 296,
+      "anchor": [
+        0.50101,
+        0.750348
+      ],
+      "bytes": 101415
+    },
+    "track/planter": {
+      "src": "assets/track/planter.png",
+      "width": 188,
+      "height": 240,
+      "anchor": [
+        0.500271,
+        1.279204
+      ],
+      "bytes": 50647
+    },
+    "track/gallery_arch": {
+      "src": "assets/track/gallery_arch.png",
+      "width": 508,
+      "height": 631,
+      "anchor": [
+        0.5,
+        0.877764
+      ],
+      "bytes": 175587
+    },
+    "track/stone_bridge": {
+      "src": "assets/track/stone_bridge.png",
+      "width": 566,
+      "height": 361,
+      "anchor": [
+        0.5,
+        0.753958
+      ],
+      "bytes": 122646
+    },
+    "track/lighthouse": {
+      "src": "assets/track/lighthouse.png",
+      "width": 183,
+      "height": 520,
+      "anchor": [
+        0.502732,
+        0.915133
+      ],
+      "bytes": 75724
+    },
+    "track/finish": {
+      "src": "assets/track/finish.png",
+      "width": 487,
+      "height": 526,
+      "anchor": [
+        0.500177,
+        0.871903
+      ],
+      "bytes": 135209
+    },
+    "track/sailboat": {
+      "src": "assets/track/sailboat.png",
+      "width": 392,
+      "height": 499,
+      "anchor": [
+        0.5,
+        0.955649
+      ],
+      "bytes": 105898
+    },
+    "track/spectator": {
+      "src": "assets/track/spectator.png",
+      "width": 169,
+      "height": 303,
+      "anchor": [
+        0.468497,
+        0.989353
+      ],
+      "bytes": 36058
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "seed": 1000,
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "contact": {
+    "time": 10.616666666666774,
+    "type": "contact",
+    "racer": "rose",
+    "lap": 1,
+    "s": 232.56303797677703,
+    "kmh": 54.8070426001816,
+    "outcome": "solid contact with taxi",
+    "trafficId": "traffic-2"
+  },
+  "contactState": {
+    "file": "taxi-solid-contact.png",
+    "time": 10.750000000000114,
+    "playerS": 234.23397461488378,
+    "playerX": -0.06668818348307821,
+    "speedKmh": 57.81370496988088
+  },
+  "overtake": {
+    "taxiId": "traffic-2",
+    "taxiS": 254.027842543992,
+    "taxiX": -2.221261218556216,
+    "playerS": 261.3043989892695,
+    "playerX": 3.4257278401403584,
+    "speedKmh": 85.28722132322625,
+    "eventCount": 1
+  },
+  "overtakeState": {
+    "file": "taxi-clean-overtake.png",
+    "time": 12.250000000000188,
+    "playerS": 261.3043989892695,
+    "playerX": 3.4257278401403584,
+    "speedKmh": 85.28722132322625
+  },
+  "errors": []
+}

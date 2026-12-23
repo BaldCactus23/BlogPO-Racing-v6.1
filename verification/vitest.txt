@@ -1,0 +1,18 @@
+
+ RUN  v5.1.2 C:/Users/user/Documents/kimi/tasks/2026-12-23/18-47-32-08c15fbf/blogpo-racing-v6/game
+
+ ✓ src/game/simulation.test.ts (29 tests) 1198ms
+   ✓ Laps, gifts and reproducibility (7)
+     ✓ reproduces finish time and event log for the same seed and inputs 712ms
+stdout | src/game/balance.test.ts > 20-layout race balance evidence > writes comparable idle, edge and active-driving results
+BALANCE [{"strategy":"idle","medianTime":64.72266919773928,"medianContacts":15,"winRate":0,"meanPickups":0.4,"magnets":39,"fallbacks":19},{"strategy":"left","medianTime":61.21254608215066,"medianContacts":3,"winRate":0.4,"meanPickups":0.65,"magnets":42,"fallbacks":13},{"strategy":"skilled","medianTime":62.88778206231246,"medianContacts":9,"winRate":0,"meanPickups":3.25,"magnets":44,"fallbacks":13}]
+
+ ✓ src/game/balance.test.ts (1 test) 14511ms
+   ✓ 20-layout race balance evidence (1)
+     ✓ writes comparable idle, edge and active-driving results 14509ms
+
+ Test Files  2 passed (2)
+      Tests  30 passed (30)
+   Start at  01:23:03
+   Duration  14.77s (tests 100%)
+

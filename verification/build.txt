@@ -1,0 +1,19 @@
+
+> game-3d-app@0.0.0 build
+> tsc -b && vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 57 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.60 kB │ gzip:   0.39 kB
+dist/assets/index-D6M61K2K.css    5.04 kB │ gzip:   1.77 kB
+dist/assets/index-CI3alSQe.js   896.71 kB │ gzip: 252.50 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+GAME BUILD: verified 3 output files in C:\Users\user\Documents\kimi\tasks\2026-12-23\18-47-32-08c15fbf\blogpo-racing-v6\game\dist
+✓ built in 1.97s

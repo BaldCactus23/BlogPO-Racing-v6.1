@@ -1,0 +1,1135 @@
+{
+  "data": {
+    "ready": true,
+    "debug": {
+      "phase": "title",
+      "seed": 646520333,
+      "time": 0,
+      "countdown": 2.2,
+      "playerS": 0,
+      "playerX": 0,
+      "playerTargetX": 0,
+      "speedKmh": 0,
+      "lap": 1,
+      "place": 3,
+      "progress": 0,
+      "events": [],
+      "finishResult": null,
+      "visibleGift": null,
+      "racers": [
+        {
+          "id": "gold",
+          "personality": "inside",
+          "s": 12,
+          "previousS": 12,
+          "x": -1.8,
+          "previousX": -1.8,
+          "vx": 0,
+          "targetX": -1.8,
+          "speed": 0,
+          "width": 1.9,
+          "length": 4,
+          "wheelRadius": 0.34,
+          "wheelSpin": 0,
+          "wheelTurn": 0,
+          "yawOffset": 0,
+          "roll": 0,
+          "pitch": 0,
+          "accel": 0,
+          "goal": 0,
+          "brakeLights": false,
+          "finished": false,
+          "finishTime": null,
+          "finishPlace": null,
+          "pickups": 0,
+          "turbo": 0,
+          "shield": 0,
+          "shieldUsed": false,
+          "boost": 0,
+          "magnetPending": 0,
+          "contactCooldowns": {},
+          "aiPhase": 19.471867945976555
+        },
+        {
+          "id": "mint",
+          "personality": "attacker",
+          "s": 6,
+          "previousS": 6,
+          "x": 1.8,
+          "previousX": 1.8,
+          "vx": 0,
+          "targetX": 1.8,
+          "speed": 0,
+          "width": 1.9,
+          "length": 4,
+          "wheelRadius": 0.34,
+          "wheelSpin": 0,
+          "wheelTurn": 0,
+          "yawOffset": 0,
+          "roll": 0,
+          "pitch": 0,
+          "accel": 0,
+          "goal": 0,
+          "brakeLights": false,
+          "finished": false,
+          "finishTime": null,
+          "finishPlace": null,
+          "pickups": 0,
+          "turbo": 0,
+          "shield": 0,
+          "shieldUsed": false,
+          "boost": 0,
+          "magnetPending": 0,
+          "contactCooldowns": {},
+          "aiPhase": 11.5072819031775
+        },
+        {
+          "id": "rose",
+          "personality": "player",
+          "s": 0,
+          "previousS": 0,
+          "x": 0,
+          "previousX": 0,
+          "vx": 0,
+          "targetX": 0,
+          "speed": 0,
+          "width": 1.9,
+          "length": 4,
+          "wheelRadius": 0.34,
+          "wheelSpin": 0,
+          "wheelTurn": 0,
+          "yawOffset": 0,
+          "roll": 0,
+          "pitch": 0,
+          "accel": 0,
+          "goal": 0,
+          "brakeLights": false,
+          "finished": false,
+          "finishTime": null,
+          "finishPlace": null,
+          "pickups": 0,
+          "turbo": 0,
+          "shield": 0,
+          "shieldUsed": false,
+          "boost": 0,
+          "magnetPending": 0,
+          "contactCooldowns": {},
+          "aiPhase": 4.276739633642137
+        },
+        {
+          "id": "lilac",
+          "personality": "careful",
+          "s": -6,
+          "previousS": -6,
+          "x": -1.8,
+          "previousX": -1.8,
+          "vx": 0,
+          "targetX": -1.8,
+          "speed": 0,
+          "width": 1.9,
+          "length": 4,
+          "wheelRadius": 0.34,
+          "wheelSpin": 0,
+          "wheelTurn": 0,
+          "yawOffset": 0,
+          "roll": 0,
+          "pitch": 0,
+          "accel": 0,
+          "goal": 0,
+          "brakeLights": false,
+          "finished": false,
+          "finishTime": null,
+          "finishPlace": null,
+          "pickups": 0,
+          "turbo": 0,
+          "shield": 0,
+          "shieldUsed": false,
+          "boost": 0,
+          "magnetPending": 0,
+          "contactCooldowns": {},
+          "aiPhase": 2.7441849606111646
+        },
+        {
+          "id": "sky",
+          "personality": "risk",
+          "s": -12,
+          "previousS": -12,
+          "x": 1.8,
+          "previousX": 1.8,
+          "vx": 0,
+          "targetX": 1.8,
+          "speed": 0,
+          "width": 1.9,
+          "length": 4,
+          "wheelRadius": 0.34,
+          "wheelSpin": 0,
+          "wheelTurn": 0,
+          "yawOffset": 0,
+          "roll": 0,
+          "pitch": 0,
+          "accel": 0,
+          "goal": 0,
+          "brakeLights": false,
+          "finished": false,
+          "finishTime": null,
+          "finishPlace": null,
+          "pickups": 0,
+          "turbo": 0,
+          "shield": 0,
+          "shieldUsed": false,
+          "boost": 0,
+          "magnetPending": 0,
+          "contactCooldowns": {},
+          "aiPhase": 2.9595619766041636
+        }
+      ],
+      "traffic": [
+        {
+          "id": "traffic-1",
+          "model": "compact",
+          "color": 6928604,
+          "s": 38,
+          "previousS": 38,
+          "x": -2.741367861162871,
+          "previousX": -2.741367861162871,
+          "vx": 0,
+          "targetX": -2.741367861162871,
+          "speed": 18.40580483037047,
+          "targetSpeed": 18.40580483037047,
+          "cruiseSpeed": 18.40580483037047,
+          "pendingX": null,
+          "width": 1.76,
+          "length": 3.75,
+          "wheelRadius": 0.31,
+          "wheelSpin": 0,
+          "indicator": 0,
+          "warning": 0,
+          "maneuverId": null,
+          "contactCooldowns": {},
+          "aiPhase": 3.275031241122633
+        },
+        {
+          "id": "traffic-2",
+          "model": "taxi",
+          "color": 16764732,
+          "s": 94,
+          "previousS": 94,
+          "x": 0.06716216346248982,
+          "previousX": 0.06716216346248982,
+          "vx": 0,
+          "targetX": 0.06716216346248982,
+          "speed": 12.215736345853657,
+          "targetSpeed": 12.215736345853657,
+          "cruiseSpeed": 12.215736345853657,
+          "pendingX": null,
+          "width": 1.84,
+          "length": 4.35,
+          "wheelRadius": 0.33,
+          "wheelSpin": 0,
+          "indicator": 0,
+          "warning": 0,
+          "maneuverId": null,
+          "contactCooldowns": {},
+          "aiPhase": 7.376930755097419
+        },
+        {
+          "id": "traffic-3",
+          "model": "wagon",
+          "color": 15306610,
+          "s": 176,
+          "previousS": 176,
+          "x": 2.824690873641521,
+          "previousX": 2.824690873641521,
+          "vx": 0,
+          "targetX": 2.824690873641521,
+          "speed": 16.097740205237642,
+          "targetSpeed": 16.097740205237642,
+          "cruiseSpeed": 16.097740205237642,
+          "pendingX": null,
+          "width": 1.88,
+          "length": 4.55,
+          "wheelRadius": 0.34,
+          "wheelSpin": 0,
+          "indicator": 0,
+          "warning": 0,
+          "maneuverId": null,
+          "contactCooldowns": {},
+          "aiPhase": 3.699495390057564
+        },
+        {
+          "id": "traffic-4",
+          "model": "minibus",
+          "color": 9420689,
+          "s": 272,
+          "previousS": 272,
+          "x": -2.6499238579533992,
+          "previousX": -2.6499238579533992,
+          "vx": 0,
+          "targetX": -2.6499238579533992,
+          "speed": 12.31712231459096,
+          "targetSpeed": 12.31712231459096,
+          "cruiseSpeed": 12.31712231459096,
+          "pendingX": null,
+          "width": 1.96,
+          "length": 4.75,
+          "wheelRadius": 0.36,
+          "wheelSpin": 0,
+          "indicator": 0,
+          "warning": 0,
+          "maneuverId": null,
+          "contactCooldowns": {},
+          "aiPhase": 2.3811684446409345
+        },
+        {
+          "id": "traffic-5",
+          "model": "delivery",
+          "color": 15261899,
+          "s": 382,
+          "previousS": 382,
+          "x": -0.15940225180238488,
+          "previousX": -0.15940225180238488,
+          "vx": 0,
+          "targetX": -0.15940225180238488,
+          "speed": 18.835307739675045,
+          "targetSpeed": 18.835307739675045,
+          "cruiseSpeed": 18.835307739675045,
+          "pendingX": null,
+          "width": 1.98,
+          "length": 4.65,
+          "wheelRadius": 0.36,
+          "wheelSpin": 0,
+          "indicator": 0,
+          "warning": 0,
+          "maneuverId": null,
+          "contactCooldowns": {},
+          "aiPhase": 15.024893953464925
+        },
+        {
+          "id": "traffic-6",
+          "model": "icecream",
+          "color": 16773586,
+          "s": 505,
+          "previousS": 505,
+          "x": 2.5018612142652272,
+          "previousX": 2.5018612142652272,
+          "vx": 0,
+          "targetX": 2.5018612142652272,
+          "speed": 16.87112542358227,
+          "targetSpeed": 16.87112542358227,
+          "cruiseSpeed": 16.87112542358227,
+          "pendingX": null,
+          "width": 2.04,
+          "length": 4.2,
+          "wheelRadius": 0.37,
+          "wheelSpin": 0,
+          "indicator": 0,
+          "warning": 0,
+          "maneuverId": null,
+          "contactCooldowns": {},
+          "aiPhase": 8.063476086594164
+        },
+        {
+          "id": "traffic-7",
+          "model": "compact",
+          "color": 11901659,
+          "s": 635,
+          "previousS": 635,
+          "x": -2.5433846333995462,
+          "previousX": -2.5433846333995462,
+          "vx": 0,
+          "targetX": -2.5433846333995462,
+          "speed": 16.107109801843762,
+          "targetSpeed": 16.107109801843762,
+          "cruiseSpeed": 16.107109801843762,
+          "pendingX": null,
+          "width": 1.76,
+          "length": 3.75,
+          "wheelRadius": 0.31,
+          "wheelSpin": 0,
+          "indicator": 0,
+          "warning": 0,
+          "maneuverId": null,
+          "contactCooldowns": {},
+          "aiPhase": 12.642319100908935
+        },
+        {
+          "id": "traffic-8",
+          "model": "wagon",
+          "color": 7978420,
+          "s": 780,
+          "previousS": 780,
+          "x": 0.1941490203142166,
+          "previousX": 0.1941490203142166,
+          "vx": 0,
+          "targetX": 0.1941490203142166,
+          "speed": 12.335651515983045,
+          "targetSpeed": 12.335651515983045,
+          "cruiseSpeed": 12.335651515983045,
+          "pendingX": null,
+          "width": 1.88,
+          "length": 4.55,
+          "wheelRadius": 0.34,
+          "wheelSpin": 0,
+          "indicator": 0,
+          "warning": 0,
+          "maneuverId": null,
+          "contactCooldowns": {},
+          "aiPhase": 11.274862568825483
+        }
+      ],
+      "magnets": [],
+      "activeSessions": 1,
+      "quality": 1,
+      "audio": false,
+      "audioEvents": [],
+      "performance": {
+        "fps": 2.294630564520964,
+        "calls": 102,
+        "triangles": 173598,
+        "geometries": 52,
+        "textures": 12,
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "pixelRatio": 1,
+        "quality": 1
+      },
+      "inventory": [
+        {
+          "name": "Mesh",
+          "triangles": 15840,
+          "instances": 1320
+        },
+        {
+          "name": "Mesh",
+          "triangles": 14352,
+          "instances": 1196
+        },
+        {
+          "name": "Mesh",
+          "triangles": 9420,
+          "instances": 471
+        },
+        {
+          "name": "Mesh",
+          "triangles": 3600,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 3600,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Shell",
+          "triangles": 3350,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Shell",
+          "triangles": 2720,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Shell",
+          "triangles": 2720,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2700,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2700,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Shell",
+          "triangles": 2694,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Shell",
+          "triangles": 2634,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Shell",
+          "triangles": 2634,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Shell",
+          "triangles": 2546,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Shell",
+          "triangles": 2534,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2280,
+          "instances": 114
+        },
+        {
+          "name": "Body_Continuous_Coachwork_mesh001",
+          "triangles": 2227,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Shell",
+          "triangles": 2084,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 1840,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Shell",
+          "triangles": 1810,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 1800,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Shell",
+          "triangles": 1784,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 1500,
+          "instances": 75
+        },
+        {
+          "name": "Demo_Shell",
+          "triangles": 1426,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Front_Wheels",
+          "triangles": 927,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Rear_Wheels",
+          "triangles": 927,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Rear_Wheels",
+          "triangles": 927,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Front_Wheels",
+          "triangles": 927,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Front_Wheels",
+          "triangles": 926,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Rear_Wheels",
+          "triangles": 926,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Front_Wheels",
+          "triangles": 926,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Rear_Wheels",
+          "triangles": 926,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Front_Wheels",
+          "triangles": 926,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Rear_Wheels",
+          "triangles": 926,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Front_Wheels",
+          "triangles": 926,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Rear_Wheels",
+          "triangles": 926,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Front_Wheels",
+          "triangles": 926,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Rear_Wheels",
+          "triangles": 926,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Front_Wheels",
+          "triangles": 926,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Rear_Wheels",
+          "triangles": 926,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 900,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Rear_Wheels",
+          "triangles": 751,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Front_Wheels",
+          "triangles": 751,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Rear_Wheels",
+          "triangles": 751,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Front_Wheels",
+          "triangles": 750,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Rear_Wheels",
+          "triangles": 750,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Front_Wheels",
+          "triangles": 750,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Rear_Wheels",
+          "triangles": 741,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Front_Wheels",
+          "triangles": 740,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Rear_Wheels",
+          "triangles": 740,
+          "instances": 1
+        },
+        {
+          "name": "Demo_Front_Wheels",
+          "triangles": 740,
+          "instances": 1
+        },
+        {
+          "name": "racer-gold",
+          "triangles": 720,
+          "instances": 1
+        },
+        {
+          "name": "racer-mint",
+          "triangles": 720,
+          "instances": 1
+        },
+        {
+          "name": "racer-rose",
+          "triangles": 720,
+          "instances": 1
+        },
+        {
+          "name": "racer-lilac",
+          "triangles": 720,
+          "instances": 1
+        },
+        {
+          "name": "racer-sky",
+          "triangles": 720,
+          "instances": 1
+        },
+        {
+          "name": "traffic-1",
+          "triangles": 720,
+          "instances": 1
+        },
+        {
+          "name": "traffic-2",
+          "triangles": 720,
+          "instances": 1
+        },
+        {
+          "name": "traffic-3",
+          "triangles": 720,
+          "instances": 1
+        },
+        {
+          "name": "traffic-4",
+          "triangles": 720,
+          "instances": 1
+        },
+        {
+          "name": "traffic-5",
+          "triangles": 720,
+          "instances": 1
+        },
+        {
+          "name": "traffic-6",
+          "triangles": 720,
+          "instances": 1
+        },
+        {
+          "name": "traffic-7",
+          "triangles": 720,
+          "instances": 1
+        },
+        {
+          "name": "traffic-8",
+          "triangles": 720,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 672,
+          "instances": 21
+        },
+        {
+          "name": "Mesh",
+          "triangles": 588,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 588,
+          "instances": 1
+        },
+        {
+          "name": "Body_Continuous_Coachwork_mesh001_8",
+          "triangles": 472,
+          "instances": 1
+        },
+        {
+          "name": "Body_Continuous_Coachwork_mesh001_1",
+          "triangles": 415,
+          "instances": 1
+        },
+        {
+          "name": "Body_Continuous_Coachwork_mesh001_9",
+          "triangles": 364,
+          "instances": 1
+        },
+        {
+          "name": "Body_Continuous_Coachwork_mesh001_10",
+          "triangles": 349,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 320,
+          "instances": 8
+        },
+        {
+          "name": "Mesh",
+          "triangles": 320,
+          "instances": 8
+        },
+        {
+          "name": "Body_Continuous_Coachwork_mesh001_2",
+          "triangles": 299,
+          "instances": 1
+        },
+        {
+          "name": "Body_Continuous_Coachwork_mesh001_6",
+          "triangles": 284,
+          "instances": 1
+        },
+        {
+          "name": "Body_Continuous_Coachwork_mesh001_4",
+          "triangles": 225,
+          "instances": 1
+        },
+        {
+          "name": "Body_Continuous_Coachwork_mesh001_7",
+          "triangles": 200,
+          "instances": 1
+        },
+        {
+          "name": "Body_Continuous_Coachwork_mesh001_3",
+          "triangles": 186,
+          "instances": 1
+        },
+        {
+          "name": "Body_Continuous_Coachwork_mesh001_5",
+          "triangles": 138,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 128,
+          "instances": 4
+        },
+        {
+          "name": "Body_Continuous_Coachwork_mesh001_11",
+          "triangles": 104,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 12,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 12,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 12,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "racer-gold",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "racer-gold",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "racer-mint",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "racer-mint",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "racer-rose",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "racer-lilac",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "racer-lilac",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "racer-sky",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "racer-sky",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "traffic-1",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "traffic-1",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "traffic-2",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "traffic-2",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "traffic-3",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "traffic-3",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "traffic-4",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "traffic-4",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "traffic-5",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "traffic-5",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "traffic-6",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "traffic-6",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "traffic-7",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "traffic-7",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "traffic-8",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "Mesh",
+          "triangles": 2,
+          "instances": 1
+        },
+        {
+          "name": "traffic-8",
+          "triangles": 2,
+          "instances": 1
+        }
+      ],
+      "models": {
+        "player": "rose.glb",
+        "racers": [
+          "gold.glb",
+          "mint.glb",
+          "rose.glb",
+          "lilac.glb",
+          "sky.glb"
+        ],
+        "traffic": [
+          "compact.glb",
+          "taxi.glb",
+          "wagon.glb",
+          "minibus.glb",
+          "delivery.glb",
+          "icecream.glb"
+        ]
+      }
+    },
+    "body": "BLOGPO RACING · V6.1\nЛимонная\nбухта\n\nДва круга по живому побережью.\nОдин палец — вся дорога.\n\nИграть\n→\nЗвук: выкл.\nНовая раскладка\n\nАвторазгон · Веди пальцем или мышью\nA / D — на клавиатуре · Esc — пауза",
+    "canvas": [
+      390,
+      844
+    ]
+  },
+  "messages": [
+    {
+      "type": "warning",
+      "text": "[.WebGL-0x36ec003d5a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    },
+    {
+      "type": "warning",
+      "text": "[.WebGL-0x36ec003d5a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    },
+    {
+      "type": "warning",
+      "text": "[.WebGL-0x36ec003d5a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels"
+    },
+    {
+      "type": "warning",
+      "text": "[.WebGL-0x36ec003d5a00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+    }
+  ]
+}

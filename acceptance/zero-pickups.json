@@ -1,0 +1,2192 @@
+{
+  "seed": 1000,
+  "finish": {
+    "seed": 1000,
+    "place": 5,
+    "time": 64.42938068095393,
+    "gap": 3.4855262080801808,
+    "events": [
+      {
+        "time": 5.716666666666652,
+        "type": "contact",
+        "racer": "gold",
+        "lap": 1,
+        "s": 118.6811385945402,
+        "kmh": 105.78844488685306,
+        "outcome": "solid contact with compact",
+        "trafficId": "traffic-1"
+      },
+      {
+        "time": 6.183333333333317,
+        "type": "contact",
+        "racer": "mint",
+        "lap": 1,
+        "s": 125.183508116589,
+        "kmh": 109.87038733643661,
+        "outcome": "solid contact with compact",
+        "trafficId": "traffic-1"
+      },
+      {
+        "time": 6.349999999999983,
+        "type": "miss",
+        "racer": "rose",
+        "lap": 1,
+        "s": 125.30354237518817,
+        "kmh": 117.79375198651033,
+        "outcome": "passed without contact; no reward",
+        "giftId": "gift-1-1",
+        "giftX": 2.478546152031049
+      },
+      {
+        "time": 6.449999999999982,
+        "type": "contact",
+        "racer": "rose",
+        "lap": 1,
+        "s": 128.6794395938299,
+        "kmh": 110.74850817766003,
+        "outcome": "solid contact with compact",
+        "trafficId": "traffic-1"
+      },
+      {
+        "time": 6.816666666666648,
+        "type": "pickup",
+        "racer": "sky",
+        "lap": 1,
+        "s": 124.67116516692373,
+        "kmh": 119.86497024132282,
+        "outcome": "first physical contact; one owner",
+        "giftId": "gift-1-1",
+        "giftX": 2.478546152031049,
+        "prize": "magnet"
+      },
+      {
+        "time": 6.833333333333314,
+        "type": "magnet",
+        "racer": "sky",
+        "lap": 1,
+        "s": 124.67116516692373,
+        "kmh": 119.86497024132282,
+        "outcome": "warning: one-second indicator before maneuver",
+        "prize": "magnet",
+        "target": "lilac",
+        "trafficId": "traffic-2"
+      },
+      {
+        "time": 7.366666666666646,
+        "type": "contact",
+        "racer": "sky",
+        "lap": 1,
+        "s": 142.57256887556417,
+        "kmh": 111.88480499900338,
+        "outcome": "solid contact with compact",
+        "trafficId": "traffic-1"
+      },
+      {
+        "time": 7.816666666666644,
+        "type": "magnet",
+        "racer": "sky",
+        "lap": 1,
+        "s": 156.10461804334952,
+        "kmh": 118.13956034003252,
+        "outcome": "traffic begins a fixed-zone maneuver",
+        "prize": "magnet",
+        "target": "lilac",
+        "trafficId": "traffic-2"
+      },
+      {
+        "time": 8.24999999999999,
+        "type": "contact",
+        "racer": "gold",
+        "lap": 1,
+        "s": 203.09403537390085,
+        "kmh": 110.2678913781427,
+        "outcome": "solid contact with taxi",
+        "trafficId": "traffic-2"
+      },
+      {
+        "time": 8.700000000000012,
+        "type": "contact",
+        "racer": "mint",
+        "lap": 1,
+        "s": 208.7353006246707,
+        "kmh": 109.75469406510886,
+        "outcome": "solid contact with taxi",
+        "trafficId": "traffic-2"
+      },
+      {
+        "time": 8.816666666666684,
+        "type": "magnet",
+        "racer": "sky",
+        "lap": 1,
+        "s": 189.3025453773551,
+        "kmh": 120.44557447223644,
+        "outcome": "traffic completed the maneuver",
+        "prize": "magnet",
+        "target": "lilac",
+        "trafficId": "traffic-2"
+      },
+      {
+        "time": 9.233333333333372,
+        "type": "contact",
+        "racer": "lilac",
+        "lap": 1,
+        "s": 215.07576025832026,
+        "kmh": 64.12408424227065,
+        "outcome": "solid contact with taxi",
+        "trafficId": "traffic-2"
+      },
+      {
+        "time": 9.600000000000056,
+        "type": "contact",
+        "racer": "lilac",
+        "lap": 1,
+        "s": 219.5980192603104,
+        "kmh": 69.80833318910105,
+        "outcome": "solid racer contact",
+        "target": "sky"
+      },
+      {
+        "time": 10.083333333333414,
+        "type": "contact",
+        "racer": "lilac",
+        "lap": 1,
+        "s": 227.73929356955375,
+        "kmh": 74.23607291676028,
+        "outcome": "solid contact with taxi",
+        "trafficId": "traffic-2"
+      },
+      {
+        "time": 10.100000000000081,
+        "type": "contact",
+        "racer": "mint",
+        "lap": 1,
+        "s": 249.18269623803653,
+        "kmh": 84.97812679684498,
+        "outcome": "solid racer contact",
+        "target": "rose"
+      },
+      {
+        "time": 10.300000000000091,
+        "type": "contact",
+        "racer": "lilac",
+        "lap": 1,
+        "s": 232.27583738729558,
+        "kmh": 76.33047733383997,
+        "outcome": "solid racer contact",
+        "target": "sky"
+      },
+      {
+        "time": 11.783333333333498,
+        "type": "miss",
+        "racer": "rose",
+        "lap": 1,
+        "s": 285.02896272114583,
+        "kmh": 80.09802107029059,
+        "outcome": "passed without contact; no reward",
+        "giftId": "gift-1-2",
+        "giftX": 0.34587651828769594
+      },
+      {
+        "time": 12.150000000000183,
+        "type": "contact",
+        "racer": "mint",
+        "lap": 1,
+        "s": 297.69267303328223,
+        "kmh": 76.43885998349595,
+        "outcome": "solid racer contact",
+        "target": "rose"
+      },
+      {
+        "time": 12.550000000000203,
+        "type": "pickup",
+        "racer": "lilac",
+        "lap": 1,
+        "s": 284.4835627609912,
+        "kmh": 83.68869321016976,
+        "outcome": "first physical contact; one owner",
+        "giftId": "gift-1-2",
+        "giftX": 0.34587651828769594,
+        "prize": "magnet"
+      },
+      {
+        "time": 12.56666666666687,
+        "type": "magnet",
+        "racer": "lilac",
+        "lap": 1,
+        "s": 284.4835627609912,
+        "kmh": 83.68869321016976,
+        "outcome": "warning: one-second indicator before maneuver",
+        "prize": "magnet",
+        "target": "rose",
+        "trafficId": "traffic-3"
+      },
+      {
+        "time": 13.550000000000253,
+        "type": "magnet",
+        "racer": "lilac",
+        "lap": 1,
+        "s": 307.22573369122466,
+        "kmh": 87.05116111401048,
+        "outcome": "traffic begins a fixed-zone maneuver",
+        "prize": "magnet",
+        "target": "rose",
+        "trafficId": "traffic-3"
+      },
+      {
+        "time": 14.550000000000303,
+        "type": "magnet",
+        "racer": "lilac",
+        "lap": 1,
+        "s": 332.74433672953205,
+        "kmh": 101.17759641700147,
+        "outcome": "traffic completed the maneuver",
+        "prize": "magnet",
+        "target": "rose",
+        "trafficId": "traffic-3"
+      },
+      {
+        "time": 17.000000000000316,
+        "type": "contact",
+        "racer": "gold",
+        "lap": 1,
+        "s": 456.6807459491092,
+        "kmh": 112.52820095191913,
+        "outcome": "solid contact with wagon",
+        "trafficId": "traffic-3"
+      },
+      {
+        "time": 17.366666666666962,
+        "type": "pickup",
+        "racer": "mint",
+        "lap": 1,
+        "s": 455.9362637361079,
+        "kmh": 121.6241523970444,
+        "outcome": "first physical contact; one owner",
+        "giftId": "gift-1-3",
+        "giftX": -2.8939166540512815,
+        "prize": "turbo"
+      },
+      {
+        "time": 17.366666666666962,
+        "type": "turbo",
+        "racer": "mint",
+        "lap": 1,
+        "s": 455.9362637361079,
+        "kmh": 121.6241523970444,
+        "outcome": "target speed +15% for 2.5 s",
+        "giftId": "gift-1-3",
+        "prize": "turbo"
+      },
+      {
+        "time": 18.366666666666905,
+        "type": "contact",
+        "racer": "rose",
+        "lap": 1,
+        "s": 478.59333477861315,
+        "kmh": 66.69393989122273,
+        "outcome": "solid contact with wagon",
+        "trafficId": "traffic-3"
+      },
+      {
+        "time": 19.466666666666843,
+        "type": "contact",
+        "racer": "lilac",
+        "lap": 1,
+        "s": 496.41064767888685,
+        "kmh": 67.13877552474386,
+        "outcome": "solid contact with wagon",
+        "trafficId": "traffic-3"
+      },
+      {
+        "time": 19.733333333333494,
+        "type": "contact",
+        "racer": "rose",
+        "lap": 1,
+        "s": 507.8821268485007,
+        "kmh": 87.62185657283598,
+        "outcome": "solid contact with wagon",
+        "trafficId": "traffic-3"
+      },
+      {
+        "time": 20.18333333333347,
+        "type": "contact",
+        "racer": "lilac",
+        "lap": 1,
+        "s": 509.9453024161518,
+        "kmh": 76.26292266320269,
+        "outcome": "solid racer contact",
+        "target": "sky"
+      },
+      {
+        "time": 20.33333333333346,
+        "type": "contact",
+        "racer": "lilac",
+        "lap": 1,
+        "s": 513.1518256867948,
+        "kmh": 73.77468247004676,
+        "outcome": "solid contact with wagon",
+        "trafficId": "traffic-3"
+      },
+      {
+        "time": 22.566666666666666,
+        "type": "pickup",
+        "racer": "mint",
+        "lap": 1,
+        "s": 624.9581423875024,
+        "kmh": 119.93459705642111,
+        "outcome": "first physical contact; one owner",
+        "giftId": "gift-1-4",
+        "giftX": 0.2675299092428759,
+        "prize": "magnet"
+      },
+      {
+        "time": 22.583333333333332,
+        "type": "magnet",
+        "racer": "mint",
+        "lap": 1,
+        "s": 624.9581423875024,
+        "kmh": 119.93459705642111,
+        "outcome": "warning: one-second indicator before maneuver",
+        "prize": "magnet",
+        "target": "gold",
+        "trafficId": "traffic-4"
+      },
+      {
+        "time": 23.56666666666661,
+        "type": "magnet",
+        "racer": "mint",
+        "lap": 1,
+        "s": 657.7435035524167,
+        "kmh": 117.46586880996185,
+        "outcome": "traffic begins a fixed-zone maneuver",
+        "prize": "magnet",
+        "target": "gold",
+        "trafficId": "traffic-4"
+      },
+      {
+        "time": 24.566666666666553,
+        "type": "magnet",
+        "racer": "mint",
+        "lap": 1,
+        "s": 688.1489055962966,
+        "kmh": 98.57313869027031,
+        "outcome": "traffic completed the maneuver",
+        "prize": "magnet",
+        "target": "gold",
+        "trafficId": "traffic-4"
+      },
+      {
+        "time": 24.96666666666653,
+        "type": "contact",
+        "racer": "gold",
+        "lap": 1,
+        "s": 710.848740461223,
+        "kmh": 77.05952596390958,
+        "outcome": "solid contact with minibus",
+        "trafficId": "traffic-4"
+      },
+      {
+        "time": 25.66666666666649,
+        "type": "contact",
+        "racer": "gold",
+        "lap": 1,
+        "s": 726.6559163845079,
+        "kmh": 72.86369246793706,
+        "outcome": "solid contact with minibus",
+        "trafficId": "traffic-4"
+      },
+      {
+        "time": 26.56666666666644,
+        "type": "contact",
+        "racer": "mint",
+        "lap": 1,
+        "s": 737.3759891461375,
+        "kmh": 73.95178513171044,
+        "outcome": "solid contact with minibus",
+        "trafficId": "traffic-4"
+      },
+      {
+        "time": 27.2666666666664,
+        "type": "contact",
+        "racer": "mint",
+        "lap": 1,
+        "s": 752.9383002475714,
+        "kmh": 76.26266340520819,
+        "outcome": "solid contact with minibus",
+        "trafficId": "traffic-4"
+      },
+      {
+        "time": 28.766666666666314,
+        "type": "pickup",
+        "racer": "mint",
+        "lap": 1,
+        "s": 790.152638105288,
+        "kmh": 103.00313149508673,
+        "outcome": "first physical contact; one owner",
+        "giftId": "gift-1-5",
+        "giftX": 2.95401040262077,
+        "prize": "shield"
+      },
+      {
+        "time": 28.766666666666314,
+        "type": "shield",
+        "racer": "mint",
+        "lap": 1,
+        "s": 790.152638105288,
+        "kmh": 103.00313149508673,
+        "outcome": "one collision penalty protected for 3 s",
+        "giftId": "gift-1-5",
+        "prize": "shield"
+      },
+      {
+        "time": 30.133333333332903,
+        "type": "contact",
+        "racer": "rose",
+        "lap": 1,
+        "s": 800.7027150526362,
+        "kmh": 101.0235759528981,
+        "outcome": "solid contact with minibus",
+        "trafficId": "traffic-4"
+      },
+      {
+        "time": 30.7666666666662,
+        "type": "contact",
+        "racer": "lilac",
+        "lap": 1,
+        "s": 804.2206615713393,
+        "kmh": 106.09307289930621,
+        "outcome": "solid contact with minibus",
+        "trafficId": "traffic-4"
+      },
+      {
+        "time": 31.049999999999518,
+        "type": "shield",
+        "racer": "mint",
+        "lap": 1,
+        "s": 863.1636289495658,
+        "kmh": 120.74064800021723,
+        "outcome": "sphere absorbed one collision penalty; body remained solid",
+        "prize": "shield",
+        "trafficId": "traffic-5"
+      },
+      {
+        "time": 31.049999999999518,
+        "type": "contact",
+        "racer": "mint",
+        "lap": 1,
+        "s": 863.1636289495658,
+        "kmh": 120.74064800021723,
+        "outcome": "solid contact with delivery",
+        "trafficId": "traffic-5"
+      },
+      {
+        "time": 31.599999999999486,
+        "type": "lap",
+        "racer": "gold",
+        "lap": 2,
+        "s": 900.5250855411705,
+        "kmh": 120.37330906883271,
+        "outcome": "entered lap 2 without resetting state",
+        "place": 3
+      },
+      {
+        "time": 32.166666666666124,
+        "type": "lap",
+        "racer": "mint",
+        "lap": 2,
+        "s": 900.3126854435881,
+        "kmh": 119.97498645842627,
+        "outcome": "entered lap 2 without resetting state",
+        "place": 3
+      },
+      {
+        "time": 32.93333333333275,
+        "type": "contact",
+        "racer": "rose",
+        "lap": 1,
+        "s": 889.8571457616733,
+        "kmh": 112.70132804998974,
+        "outcome": "solid contact with delivery",
+        "trafficId": "traffic-5"
+      },
+      {
+        "time": 33.26666666666606,
+        "type": "lap",
+        "racer": "rose",
+        "lap": 2,
+        "s": 900.3669738346854,
+        "kmh": 117.23517164786465,
+        "outcome": "entered lap 2 without resetting state",
+        "place": 3
+      },
+      {
+        "time": 33.41666666666605,
+        "type": "contact",
+        "racer": "sky",
+        "lap": 1,
+        "s": 896.785712357081,
+        "kmh": 112.38285047689884,
+        "outcome": "solid contact with delivery",
+        "trafficId": "traffic-5"
+      },
+      {
+        "time": 33.53333333333271,
+        "type": "lap",
+        "racer": "sky",
+        "lap": 2,
+        "s": 900.4353648315055,
+        "kmh": 114.35725045456994,
+        "outcome": "entered lap 2 without resetting state",
+        "place": 3
+      },
+      {
+        "time": 33.66666666666604,
+        "type": "lap",
+        "racer": "lilac",
+        "lap": 2,
+        "s": 900.544408438582,
+        "kmh": 122.38438707312446,
+        "outcome": "entered lap 2 without resetting state",
+        "place": 3
+      },
+      {
+        "time": 33.7833333333327,
+        "type": "contact",
+        "racer": "lilac",
+        "lap": 2,
+        "s": 904.4841338218139,
+        "kmh": 97.45372419249986,
+        "outcome": "solid racer contact",
+        "target": "sky"
+      },
+      {
+        "time": 35.433333333332605,
+        "type": "pickup",
+        "racer": "gold",
+        "lap": 2,
+        "s": 1024.9383757307628,
+        "kmh": 118.494398166765,
+        "outcome": "first physical contact; one owner",
+        "giftId": "gift-2-1",
+        "giftX": -2.9305023971013724,
+        "prize": "magnet"
+      },
+      {
+        "time": 35.44999999999927,
+        "type": "magnet",
+        "racer": "gold",
+        "lap": 2,
+        "s": 1024.9383757307628,
+        "kmh": 118.494398166765,
+        "outcome": "warning: one-second indicator before maneuver",
+        "prize": "magnet",
+        "target": "mint",
+        "trafficId": "traffic-6"
+      },
+      {
+        "time": 36.43333333333255,
+        "type": "magnet",
+        "racer": "gold",
+        "lap": 2,
+        "s": 1058.4272769768704,
+        "kmh": 122.2419625184879,
+        "outcome": "traffic begins a fixed-zone maneuver",
+        "prize": "magnet",
+        "target": "mint",
+        "trafficId": "traffic-6"
+      },
+      {
+        "time": 37.43333333333249,
+        "type": "magnet",
+        "racer": "gold",
+        "lap": 2,
+        "s": 1092.7601932859989,
+        "kmh": 122.3881614275416,
+        "outcome": "traffic completed the maneuver",
+        "prize": "magnet",
+        "target": "mint",
+        "trafficId": "traffic-6"
+      },
+      {
+        "time": 39.366666666665715,
+        "type": "contact",
+        "racer": "mint",
+        "lap": 2,
+        "s": 1131.5528554795796,
+        "kmh": 56.85390099768238,
+        "outcome": "solid contact with compact",
+        "trafficId": "traffic-7"
+      },
+      {
+        "time": 40.066666666665675,
+        "type": "contact",
+        "racer": "mint",
+        "lap": 2,
+        "s": 1143.7336864895137,
+        "kmh": 67.02544451640127,
+        "outcome": "solid contact with compact",
+        "trafficId": "traffic-7"
+      },
+      {
+        "time": 41.433333333332264,
+        "type": "contact",
+        "racer": "rose",
+        "lap": 2,
+        "s": 1157.5154428941537,
+        "kmh": 52.278088657228906,
+        "outcome": "solid contact with compact",
+        "trafficId": "traffic-7"
+      },
+      {
+        "time": 41.933333333332236,
+        "type": "pickup",
+        "racer": "mint",
+        "lap": 2,
+        "s": 1184.4990113698839,
+        "kmh": 80.03608483132156,
+        "outcome": "first physical contact; one owner",
+        "giftId": "gift-2-2",
+        "giftX": 0.08951690278481689,
+        "prize": "shield"
+      },
+      {
+        "time": 41.933333333332236,
+        "type": "shield",
+        "racer": "mint",
+        "lap": 2,
+        "s": 1184.4990113698839,
+        "kmh": 80.03608483132156,
+        "outcome": "one collision penalty protected for 3 s",
+        "giftId": "gift-2-2",
+        "prize": "shield"
+      },
+      {
+        "time": 42.133333333332224,
+        "type": "contact",
+        "racer": "rose",
+        "lap": 2,
+        "s": 1166.3942870275598,
+        "kmh": 47.44601359763372,
+        "outcome": "solid contact with compact",
+        "trafficId": "traffic-7"
+      },
+      {
+        "time": 42.833333333332185,
+        "type": "contact",
+        "racer": "rose",
+        "lap": 2,
+        "s": 1175.0554948520382,
+        "kmh": 45.67645947985435,
+        "outcome": "solid contact with compact",
+        "trafficId": "traffic-7"
+      },
+      {
+        "time": 43.183333333332165,
+        "type": "contact",
+        "racer": "lilac",
+        "lap": 2,
+        "s": 1187.1585878011165,
+        "kmh": 77.89335334572233,
+        "outcome": "solid contact with icecream",
+        "trafficId": "traffic-6"
+      },
+      {
+        "time": 43.89999999999879,
+        "type": "contact",
+        "racer": "lilac",
+        "lap": 2,
+        "s": 1203.1653876747519,
+        "kmh": 79.14395130843992,
+        "outcome": "solid contact with icecream",
+        "trafficId": "traffic-6"
+      },
+      {
+        "time": 44.3333333333321,
+        "type": "contact",
+        "racer": "rose",
+        "lap": 2,
+        "s": 1198.8497225899798,
+        "kmh": 73.08059054960235,
+        "outcome": "solid contact with compact",
+        "trafficId": "traffic-7"
+      },
+      {
+        "time": 47.849999999998566,
+        "type": "contact",
+        "racer": "gold",
+        "lap": 2,
+        "s": 1404.5520336266982,
+        "kmh": 108.1050744663337,
+        "outcome": "solid contact with wagon",
+        "trafficId": "traffic-8"
+      },
+      {
+        "time": 48.516666666665195,
+        "type": "pickup",
+        "racer": "sky",
+        "lap": 2,
+        "s": 1354.8119255119518,
+        "kmh": 122.39898517237705,
+        "outcome": "first physical contact; one owner",
+        "giftId": "gift-2-3",
+        "giftX": 2.460168117727153,
+        "prize": "shield"
+      },
+      {
+        "time": 48.516666666665195,
+        "type": "shield",
+        "racer": "sky",
+        "lap": 2,
+        "s": 1354.8119255119518,
+        "kmh": 122.39898517237705,
+        "outcome": "one collision penalty protected for 3 s",
+        "giftId": "gift-2-3",
+        "prize": "shield"
+      },
+      {
+        "time": 49.98333333333178,
+        "type": "contact",
+        "racer": "mint",
+        "lap": 2,
+        "s": 1432.1651006000254,
+        "kmh": 99.03464313320042,
+        "outcome": "solid contact with wagon",
+        "trafficId": "traffic-8"
+      },
+      {
+        "time": 52.88333333333161,
+        "type": "pickup",
+        "racer": "mint",
+        "lap": 2,
+        "s": 1524.6249254589793,
+        "kmh": 122.35751481203009,
+        "outcome": "first physical contact; one owner",
+        "giftId": "gift-2-4",
+        "giftX": 0.23391521829180417,
+        "prize": "magnet"
+      },
+      {
+        "time": 54.899999999998165,
+        "type": "fallback",
+        "racer": "mint",
+        "lap": 2,
+        "s": 1589.3886012166531,
+        "kmh": 97.94267084507459,
+        "outcome": "magnet became a short blue thrust",
+        "prize": "magnet"
+      },
+      {
+        "time": 59.91666666666455,
+        "type": "pickup",
+        "racer": "sky",
+        "lap": 2,
+        "s": 1689.503584600702,
+        "kmh": 106.51224502322081,
+        "outcome": "first physical contact; one owner",
+        "giftId": "gift-2-5",
+        "giftX": 2.687520828912966,
+        "prize": "turbo"
+      },
+      {
+        "time": 59.91666666666455,
+        "type": "turbo",
+        "racer": "sky",
+        "lap": 2,
+        "s": 1689.503584600702,
+        "kmh": 106.51224502322081,
+        "outcome": "target speed +15% for 2.5 s",
+        "giftId": "gift-2-5",
+        "prize": "turbo"
+      },
+      {
+        "time": 60.94999999999782,
+        "type": "finish",
+        "racer": "gold",
+        "lap": 2,
+        "s": 1800.2043680865181,
+        "kmh": 120.41742931552093,
+        "outcome": "front bumper crossed 1800 m",
+        "place": 1
+      },
+      {
+        "time": 62.24999999999775,
+        "type": "finish",
+        "racer": "mint",
+        "lap": 2,
+        "s": 1800.4913941982143,
+        "kmh": 122.3911239325857,
+        "outcome": "front bumper crossed 1800 m",
+        "place": 2
+      },
+      {
+        "time": 62.96666666666437,
+        "type": "finish",
+        "racer": "sky",
+        "lap": 2,
+        "s": 1800.3798624617166,
+        "kmh": 126.40000938971102,
+        "outcome": "front bumper crossed 1800 m",
+        "place": 3
+      },
+      {
+        "time": 63.48333333333101,
+        "type": "finish",
+        "racer": "lilac",
+        "lap": 2,
+        "s": 1800.3997650001097,
+        "kmh": 122.39914659369231,
+        "outcome": "front bumper crossed 1800 m",
+        "place": 4
+      },
+      {
+        "time": 64.43333333333096,
+        "type": "finish",
+        "racer": "rose",
+        "lap": 2,
+        "s": 1800.1310436893027,
+        "kmh": 121.49205765668314,
+        "outcome": "front bumper crossed 1800 m",
+        "place": 5
+      }
+    ]
+  },
+  "pickups": 0,
+  "activations": [],
+  "avoidances": [
+    {
+      "id": "gift-1-1",
+      "giftX": 2.478546152031049,
+      "target": -3.5,
+      "side": "left",
+      "time": 5.499999999999986,
+      "s": 98.22049757048286,
+      "claimedBy": null
+    },
+    {
+      "id": "gift-1-2",
+      "giftX": 0.34587651828769594,
+      "target": -3.5,
+      "side": "left",
+      "time": 10.500000000000101,
+      "s": 254.29527808947864,
+      "claimedBy": null
+    },
+    {
+      "id": "gift-1-3",
+      "giftX": -2.8939166540512815,
+      "target": 3.5,
+      "side": "right",
+      "time": 17.000000000000316,
+      "s": 432.6429603260567,
+      "claimedBy": null
+    },
+    {
+      "id": "gift-2-2",
+      "giftX": 0.08951690278481689,
+      "target": -3.5,
+      "side": "left",
+      "time": 41.44999999999893,
+      "s": 1157.7238116307017,
+      "claimedBy": null
+    }
+  ],
+  "contacts": {
+    "player": {
+      "time": 6.449999999999982,
+      "type": "contact",
+      "racer": "rose",
+      "lap": 1,
+      "s": 128.6794395938299,
+      "kmh": 110.74850817766003,
+      "outcome": "solid contact with compact",
+      "trafficId": "traffic-1"
+    },
+    "bot": {
+      "time": 5.716666666666652,
+      "type": "contact",
+      "racer": "gold",
+      "lap": 1,
+      "s": 118.6811385945402,
+      "kmh": 105.78844488685306,
+      "outcome": "solid contact with compact",
+      "trafficId": "traffic-1"
+    }
+  },
+  "magnets": [
+    {
+      "action": {
+        "id": "magnet-1",
+        "owner": "sky",
+        "target": "lilac",
+        "trafficId": "traffic-2",
+        "phase": "warning",
+        "timer": 0.8166666666666661,
+        "fixedX": 3.05,
+        "startX": -2.4982927221417364,
+        "eventLogged": true
+      },
+      "traffic": {
+        "id": "traffic-2",
+        "model": "taxi",
+        "color": 16764732,
+        "s": 189.77739856961037,
+        "previousS": 189.5460041514393,
+        "x": -2.4995790042034387,
+        "previousX": -2.499523534119743,
+        "vx": -0.0033282050217350624,
+        "targetX": -2.4999719825573266,
+        "speed": 13.675671892240644,
+        "targetSpeed": 13.675671892240644,
+        "cruiseSpeed": 13.675671892240644,
+        "pendingX": null,
+        "width": 1.84,
+        "length": 4.35,
+        "wheelRadius": 0.33,
+        "wheelSpin": 290.234541120031,
+        "indicator": 1.833333333333334,
+        "warning": 0.8333333333333328,
+        "maneuverId": "magnet-1",
+        "contactCooldowns": {},
+        "aiPhase": 17.870403702836484
+      },
+      "frame": {
+        "file": "zero-pickups-magnet-lap-1.png",
+        "time": 6.9999999999999805,
+        "s": 146.70025233390427,
+        "kmh": 119.32825000888147,
+        "lap": 1,
+        "place": 3
+      }
+    },
+    {
+      "action": {
+        "id": "magnet-4",
+        "owner": "gold",
+        "target": "mint",
+        "trafficId": "traffic-6",
+        "phase": "warning",
+        "timer": 0.9833333333333333,
+        "fixedX": 1.843541628894323,
+        "startX": 0.10757077010348319,
+        "eventLogged": true
+      },
+      "traffic": {
+        "id": "traffic-6",
+        "model": "icecream",
+        "color": 16773586,
+        "s": 1080.8869961564008,
+        "previousS": 1080.681883867273,
+        "x": 0.10757077010348319,
+        "previousX": 0.10757077010348319,
+        "vx": -2.2799222827123753e-16,
+        "targetX": 0.10757077010348315,
+        "speed": 12.313711933937329,
+        "targetSpeed": 12.285803755372763,
+        "cruiseSpeed": 17.168627082603052,
+        "pendingX": null,
+        "width": 2.04,
+        "length": 4.2,
+        "wheelRadius": 0.37,
+        "wheelSpin": 1556.4513409632475,
+        "indicator": 2,
+        "warning": 1,
+        "maneuverId": "magnet-4",
+        "contactCooldowns": {},
+        "aiPhase": 8.230930691119283
+      },
+      "frame": {
+        "file": "zero-pickups-magnet-lap-2.png",
+        "time": 35.44999999999927,
+        "s": 971.2582114337238,
+        "kmh": 109.97393566789002,
+        "lap": 2,
+        "place": 3
+      }
+    }
+  ],
+  "audioEvents": [],
+  "frames": [
+    {
+      "file": "zero-pickups-sequence-001.png",
+      "time": 2.499999999999996,
+      "s": 22.508026911204023,
+      "kmh": 62.2673968709861,
+      "lap": 1,
+      "place": 3
+    },
+    {
+      "file": "zero-pickups-sequence-002.png",
+      "time": 4.499999999999989,
+      "s": 68.39060522543282,
+      "kmh": 101.65639754617325,
+      "lap": 1,
+      "place": 3
+    },
+    {
+      "file": "zero-pickups-sequence-003.png",
+      "time": 6.499999999999982,
+      "s": 130.2643059531523,
+      "kmh": 111.60550005238964,
+      "lap": 1,
+      "place": 3
+    },
+    {
+      "file": "zero-pickups-sequence-004.png",
+      "time": 8.500000000000002,
+      "s": 196.07295286295331,
+      "kmh": 120.45505600774366,
+      "lap": 1,
+      "place": 3
+    },
+    {
+      "file": "zero-pickups-sequence-005.png",
+      "time": 10.000000000000076,
+      "s": 242.44853259143042,
+      "kmh": 94.14612454117739,
+      "lap": 1,
+      "place": 3
+    },
+    {
+      "file": "zero-pickups-sequence-006.png",
+      "time": 12.000000000000176,
+      "s": 290.1443233630375,
+      "kmh": 80.43336809509854,
+      "lap": 1,
+      "place": 3
+    },
+    {
+      "file": "zero-pickups-turn.png",
+      "time": 12.000000000000176,
+      "s": 290.1443233630375,
+      "kmh": 80.43336809509854,
+      "lap": 1,
+      "place": 3
+    },
+    {
+      "file": "zero-pickups-sequence-007.png",
+      "time": 14.000000000000275,
+      "s": 336.1831925469611,
+      "kmh": 101.63771458444081,
+      "lap": 1,
+      "place": 3
+    },
+    {
+      "file": "zero-pickups-gallery.png",
+      "time": 15.000000000000325,
+      "s": 366.0562346905276,
+      "kmh": 118.01964670773297,
+      "lap": 1,
+      "place": 3
+    },
+    {
+      "file": "zero-pickups-sequence-008.png",
+      "time": 16.000000000000373,
+      "s": 399.06145629408536,
+      "kmh": 121.15197673390819,
+      "lap": 1,
+      "place": 3
+    },
+    {
+      "file": "zero-pickups-sequence-009.png",
+      "time": 18.00000000000026,
+      "s": 466.57818468914155,
+      "kmh": 122.36878293293663,
+      "lap": 1,
+      "place": 3
+    },
+    {
+      "file": "zero-pickups-sequence-010.png",
+      "time": 20.000000000000146,
+      "s": 514.270879048052,
+      "kmh": 92.74425312942441,
+      "lap": 1,
+      "place": 3
+    },
+    {
+      "file": "zero-pickups-sequence-011.png",
+      "time": 22.000000000000032,
+      "s": 571.5866090034937,
+      "kmh": 115.42831889929673,
+      "lap": 1,
+      "place": 3
+    },
+    {
+      "file": "zero-pickups-sequence-012.png",
+      "time": 24.49999999999989,
+      "s": 656.2127030982878,
+      "kmh": 120.36325315840344,
+      "lap": 1,
+      "place": 3
+    },
+    {
+      "file": "zero-pickups-sequence-013.png",
+      "time": 26.499999999999776,
+      "s": 711.4531235047774,
+      "kmh": 84.00475694295845,
+      "lap": 1,
+      "place": 3
+    },
+    {
+      "file": "zero-pickups-sequence-014.png",
+      "time": 28.499999999999662,
+      "s": 757.0219071125371,
+      "kmh": 82.7372458713058,
+      "lap": 1,
+      "place": 3
+    },
+    {
+      "file": "zero-pickups-bridge.png",
+      "time": 29.999999999999577,
+      "s": 796.8350485439114,
+      "kmh": 106.29335259750862,
+      "lap": 1,
+      "place": 3
+    },
+    {
+      "file": "zero-pickups-sequence-015.png",
+      "time": 30.49999999999955,
+      "s": 810.9721152618512,
+      "kmh": 107.55649715095434,
+      "lap": 1,
+      "place": 3
+    },
+    {
+      "file": "zero-pickups-sequence-016.png",
+      "time": 32.49999999999944,
+      "s": 875.585937979804,
+      "kmh": 121.62602919359364,
+      "lap": 1,
+      "place": 3
+    },
+    {
+      "file": "zero-pickups-before-seam.png",
+      "time": 33.099999999999405,
+      "s": 895.0219344944877,
+      "kmh": 115.50977929593694,
+      "lap": 1,
+      "place": 3
+    },
+    {
+      "file": "zero-pickups-before-seam.png",
+      "time": 33.1499999999994,
+      "s": 896.6047373630271,
+      "kmh": 116.09873231724582,
+      "lap": 1,
+      "place": 3
+    },
+    {
+      "file": "zero-pickups-before-seam.png",
+      "time": 33.1999999999994,
+      "s": 898.2075002196231,
+      "kmh": 116.62218384923915,
+      "lap": 1,
+      "place": 3
+    },
+    {
+      "file": "zero-pickups-before-seam.png",
+      "time": 33.249999999999396,
+      "s": 899.8252227124925,
+      "kmh": 117.09006512098378,
+      "lap": 1,
+      "place": 3
+    },
+    {
+      "file": "zero-pickups-after-seam.png",
+      "time": 33.29999999999939,
+      "s": 901.4532461524942,
+      "kmh": 117.51080160477966,
+      "lap": 2,
+      "place": 3
+    },
+    {
+      "file": "zero-pickups-sequence-017.png",
+      "time": 34.44999999999933,
+      "s": 939.4937835462791,
+      "kmh": 120.76850472862516,
+      "lap": 2,
+      "place": 3
+    },
+    {
+      "file": "zero-pickups-sequence-018.png",
+      "time": 36.449999999999214,
+      "s": 1000.3537029800955,
+      "kmh": 108.29962873481541,
+      "lap": 2,
+      "place": 3
+    },
+    {
+      "file": "zero-pickups-sequence-019.png",
+      "time": 38.4499999999991,
+      "s": 1066.0885693869184,
+      "kmh": 122.33293774468467,
+      "lap": 2,
+      "place": 3
+    },
+    {
+      "file": "zero-pickups-sequence-020.png",
+      "time": 40.44999999999899,
+      "s": 1131.7985697457414,
+      "kmh": 104.25006585397932,
+      "lap": 2,
+      "place": 3
+    },
+    {
+      "file": "zero-pickups-sequence-021.png",
+      "time": 42.44999999999887,
+      "s": 1170.32704921647,
+      "kmh": 54.74912447445974,
+      "lap": 2,
+      "place": 5
+    },
+    {
+      "file": "zero-pickups-sequence-022.png",
+      "time": 44.44999999999876,
+      "s": 1201.0910661263374,
+      "kmh": 75.5045542425879,
+      "lap": 2,
+      "place": 5
+    },
+    {
+      "file": "zero-pickups-sequence-023.png",
+      "time": 46.449999999998646,
+      "s": 1251.8673066623983,
+      "kmh": 109.74109923833136,
+      "lap": 2,
+      "place": 5
+    },
+    {
+      "file": "zero-pickups-sequence-024.png",
+      "time": 48.44999999999853,
+      "s": 1316.7176227761422,
+      "kmh": 121.31626257494871,
+      "lap": 2,
+      "place": 5
+    },
+    {
+      "file": "zero-pickups-sequence-025.png",
+      "time": 50.44999999999842,
+      "s": 1383.0767105778996,
+      "kmh": 121.08926899360964,
+      "lap": 2,
+      "place": 5
+    },
+    {
+      "file": "zero-pickups-sequence-026.png",
+      "time": 52.449999999998305,
+      "s": 1445.3221260228909,
+      "kmh": 105.81652627261415,
+      "lap": 2,
+      "place": 5
+    },
+    {
+      "file": "zero-pickups-sequence-027.png",
+      "time": 54.44999999999819,
+      "s": 1509.480739859019,
+      "kmh": 121.86086174918483,
+      "lap": 2,
+      "place": 5
+    },
+    {
+      "file": "zero-pickups-sequence-028.png",
+      "time": 56.44999999999808,
+      "s": 1575.9887964533425,
+      "kmh": 108.55934425768528,
+      "lap": 2,
+      "place": 5
+    },
+    {
+      "file": "zero-pickups-sequence-029.png",
+      "time": 58.449999999997964,
+      "s": 1627.1507537156176,
+      "kmh": 83.07163587672626,
+      "lap": 2,
+      "place": 5
+    },
+    {
+      "file": "zero-pickups-sequence-030.png",
+      "time": 60.44999999999785,
+      "s": 1675.0650829619397,
+      "kmh": 92.33112051129002,
+      "lap": 2,
+      "place": 5
+    },
+    {
+      "file": "zero-pickups-sequence-031.png",
+      "time": 62.449999999997736,
+      "s": 1734.7160067771083,
+      "kmh": 120.59402395307272,
+      "lap": 2,
+      "place": 5
+    },
+    {
+      "file": "zero-pickups-sequence-032.png",
+      "time": 64.43333333333096,
+      "s": 1800.1310436893027,
+      "kmh": 121.49205765668314,
+      "lap": 2,
+      "place": 5
+    },
+    {
+      "file": "zero-pickups-finish.png",
+      "time": 64.43333333333096,
+      "s": 1800.1310436893027,
+      "kmh": 121.49205765668314,
+      "lap": 2,
+      "place": 5
+    }
+  ],
+  "performance": {
+    "fps": 2.484472049689441,
+    "calls": 113,
+    "triangles": 177772,
+    "geometries": 96,
+    "textures": 20,
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "pixelRatio": 1,
+    "quality": 1
+  },
+  "allEvents": [
+    {
+      "time": 5.716666666666652,
+      "type": "contact",
+      "racer": "gold",
+      "lap": 1,
+      "s": 118.6811385945402,
+      "kmh": 105.78844488685306,
+      "outcome": "solid contact with compact",
+      "trafficId": "traffic-1"
+    },
+    {
+      "time": 6.183333333333317,
+      "type": "contact",
+      "racer": "mint",
+      "lap": 1,
+      "s": 125.183508116589,
+      "kmh": 109.87038733643661,
+      "outcome": "solid contact with compact",
+      "trafficId": "traffic-1"
+    },
+    {
+      "time": 6.349999999999983,
+      "type": "miss",
+      "racer": "rose",
+      "lap": 1,
+      "s": 125.30354237518817,
+      "kmh": 117.79375198651033,
+      "outcome": "passed without contact; no reward",
+      "giftId": "gift-1-1",
+      "giftX": 2.478546152031049
+    },
+    {
+      "time": 6.449999999999982,
+      "type": "contact",
+      "racer": "rose",
+      "lap": 1,
+      "s": 128.6794395938299,
+      "kmh": 110.74850817766003,
+      "outcome": "solid contact with compact",
+      "trafficId": "traffic-1"
+    },
+    {
+      "time": 6.816666666666648,
+      "type": "pickup",
+      "racer": "sky",
+      "lap": 1,
+      "s": 124.67116516692373,
+      "kmh": 119.86497024132282,
+      "outcome": "first physical contact; one owner",
+      "giftId": "gift-1-1",
+      "giftX": 2.478546152031049,
+      "prize": "magnet"
+    },
+    {
+      "time": 6.833333333333314,
+      "type": "magnet",
+      "racer": "sky",
+      "lap": 1,
+      "s": 124.67116516692373,
+      "kmh": 119.86497024132282,
+      "outcome": "warning: one-second indicator before maneuver",
+      "prize": "magnet",
+      "target": "lilac",
+      "trafficId": "traffic-2"
+    },
+    {
+      "time": 7.366666666666646,
+      "type": "contact",
+      "racer": "sky",
+      "lap": 1,
+      "s": 142.57256887556417,
+      "kmh": 111.88480499900338,
+      "outcome": "solid contact with compact",
+      "trafficId": "traffic-1"
+    },
+    {
+      "time": 7.816666666666644,
+      "type": "magnet",
+      "racer": "sky",
+      "lap": 1,
+      "s": 156.10461804334952,
+      "kmh": 118.13956034003252,
+      "outcome": "traffic begins a fixed-zone maneuver",
+      "prize": "magnet",
+      "target": "lilac",
+      "trafficId": "traffic-2"
+    },
+    {
+      "time": 8.24999999999999,
+      "type": "contact",
+      "racer": "gold",
+      "lap": 1,
+      "s": 203.09403537390085,
+      "kmh": 110.2678913781427,
+      "outcome": "solid contact with taxi",
+      "trafficId": "traffic-2"
+    },
+    {
+      "time": 8.700000000000012,
+      "type": "contact",
+      "racer": "mint",
+      "lap": 1,
+      "s": 208.7353006246707,
+      "kmh": 109.75469406510886,
+      "outcome": "solid contact with taxi",
+      "trafficId": "traffic-2"
+    },
+    {
+      "time": 8.816666666666684,
+      "type": "magnet",
+      "racer": "sky",
+      "lap": 1,
+      "s": 189.3025453773551,
+      "kmh": 120.44557447223644,
+      "outcome": "traffic completed the maneuver",
+      "prize": "magnet",
+      "target": "lilac",
+      "trafficId": "traffic-2"
+    },
+    {
+      "time": 9.233333333333372,
+      "type": "contact",
+      "racer": "lilac",
+      "lap": 1,
+      "s": 215.07576025832026,
+      "kmh": 64.12408424227065,
+      "outcome": "solid contact with taxi",
+      "trafficId": "traffic-2"
+    },
+    {
+      "time": 9.600000000000056,
+      "type": "contact",
+      "racer": "lilac",
+      "lap": 1,
+      "s": 219.5980192603104,
+      "kmh": 69.80833318910105,
+      "outcome": "solid racer contact",
+      "target": "sky"
+    },
+    {
+      "time": 10.083333333333414,
+      "type": "contact",
+      "racer": "lilac",
+      "lap": 1,
+      "s": 227.73929356955375,
+      "kmh": 74.23607291676028,
+      "outcome": "solid contact with taxi",
+      "trafficId": "traffic-2"
+    },
+    {
+      "time": 10.100000000000081,
+      "type": "contact",
+      "racer": "mint",
+      "lap": 1,
+      "s": 249.18269623803653,
+      "kmh": 84.97812679684498,
+      "outcome": "solid racer contact",
+      "target": "rose"
+    },
+    {
+      "time": 10.300000000000091,
+      "type": "contact",
+      "racer": "lilac",
+      "lap": 1,
+      "s": 232.27583738729558,
+      "kmh": 76.33047733383997,
+      "outcome": "solid racer contact",
+      "target": "sky"
+    },
+    {
+      "time": 11.783333333333498,
+      "type": "miss",
+      "racer": "rose",
+      "lap": 1,
+      "s": 285.02896272114583,
+      "kmh": 80.09802107029059,
+      "outcome": "passed without contact; no reward",
+      "giftId": "gift-1-2",
+      "giftX": 0.34587651828769594
+    },
+    {
+      "time": 12.150000000000183,
+      "type": "contact",
+      "racer": "mint",
+      "lap": 1,
+      "s": 297.69267303328223,
+      "kmh": 76.43885998349595,
+      "outcome": "solid racer contact",
+      "target": "rose"
+    },
+    {
+      "time": 12.550000000000203,
+      "type": "pickup",
+      "racer": "lilac",
+      "lap": 1,
+      "s": 284.4835627609912,
+      "kmh": 83.68869321016976,
+      "outcome": "first physical contact; one owner",
+      "giftId": "gift-1-2",
+      "giftX": 0.34587651828769594,
+      "prize": "magnet"
+    },
+    {
+      "time": 12.56666666666687,
+      "type": "magnet",
+      "racer": "lilac",
+      "lap": 1,
+      "s": 284.4835627609912,
+      "kmh": 83.68869321016976,
+      "outcome": "warning: one-second indicator before maneuver",
+      "prize": "magnet",
+      "target": "rose",
+      "trafficId": "traffic-3"
+    },
+    {
+      "time": 13.550000000000253,
+      "type": "magnet",
+      "racer": "lilac",
+      "lap": 1,
+      "s": 307.22573369122466,
+      "kmh": 87.05116111401048,
+      "outcome": "traffic begins a fixed-zone maneuver",
+      "prize": "magnet",
+      "target": "rose",
+      "trafficId": "traffic-3"
+    },
+    {
+      "time": 14.550000000000303,
+      "type": "magnet",
+      "racer": "lilac",
+      "lap": 1,
+      "s": 332.74433672953205,
+      "kmh": 101.17759641700147,
+      "outcome": "traffic completed the maneuver",
+      "prize": "magnet",
+      "target": "rose",
+      "trafficId": "traffic-3"
+    },
+    {
+      "time": 17.000000000000316,
+      "type": "contact",
+      "racer": "gold",
+      "lap": 1,
+      "s": 456.6807459491092,
+      "kmh": 112.52820095191913,
+      "outcome": "solid contact with wagon",
+      "trafficId": "traffic-3"
+    },
+    {
+      "time": 17.366666666666962,
+      "type": "pickup",
+      "racer": "mint",
+      "lap": 1,
+      "s": 455.9362637361079,
+      "kmh": 121.6241523970444,
+      "outcome": "first physical contact; one owner",
+      "giftId": "gift-1-3",
+      "giftX": -2.8939166540512815,
+      "prize": "turbo"
+    },
+    {
+      "time": 17.366666666666962,
+      "type": "turbo",
+      "racer": "mint",
+      "lap": 1,
+      "s": 455.9362637361079,
+      "kmh": 121.6241523970444,
+      "outcome": "target speed +15% for 2.5 s",
+      "giftId": "gift-1-3",
+      "prize": "turbo"
+    },
+    {
+      "time": 18.366666666666905,
+      "type": "contact",
+      "racer": "rose",
+      "lap": 1,
+      "s": 478.59333477861315,
+      "kmh": 66.69393989122273,
+      "outcome": "solid contact with wagon",
+      "trafficId": "traffic-3"
+    },
+    {
+      "time": 19.466666666666843,
+      "type": "contact",
+      "racer": "lilac",
+      "lap": 1,
+      "s": 496.41064767888685,
+      "kmh": 67.13877552474386,
+      "outcome": "solid contact with wagon",
+      "trafficId": "traffic-3"
+    },
+    {
+      "time": 19.733333333333494,
+      "type": "contact",
+      "racer": "rose",
+      "lap": 1,
+      "s": 507.8821268485007,
+      "kmh": 87.62185657283598,
+      "outcome": "solid contact with wagon",
+      "trafficId": "traffic-3"
+    },
+    {
+      "time": 20.18333333333347,
+      "type": "contact",
+      "racer": "lilac",
+      "lap": 1,
+      "s": 509.9453024161518,
+      "kmh": 76.26292266320269,
+      "outcome": "solid racer contact",
+      "target": "sky"
+    },
+    {
+      "time": 20.33333333333346,
+      "type": "contact",
+      "racer": "lilac",
+      "lap": 1,
+      "s": 513.1518256867948,
+      "kmh": 73.77468247004676,
+      "outcome": "solid contact with wagon",
+      "trafficId": "traffic-3"
+    },
+    {
+      "time": 22.566666666666666,
+      "type": "pickup",
+      "racer": "mint",
+      "lap": 1,
+      "s": 624.9581423875024,
+      "kmh": 119.93459705642111,
+      "outcome": "first physical contact; one owner",
+      "giftId": "gift-1-4",
+      "giftX": 0.2675299092428759,
+      "prize": "magnet"
+    },
+    {
+      "time": 22.583333333333332,
+      "type": "magnet",
+      "racer": "mint",
+      "lap": 1,
+      "s": 624.9581423875024,
+      "kmh": 119.93459705642111,
+      "outcome": "warning: one-second indicator before maneuver",
+      "prize": "magnet",
+      "target": "gold",
+      "trafficId": "traffic-4"
+    },
+    {
+      "time": 23.56666666666661,
+      "type": "magnet",
+      "racer": "mint",
+      "lap": 1,
+      "s": 657.7435035524167,
+      "kmh": 117.46586880996185,
+      "outcome": "traffic begins a fixed-zone maneuver",
+      "prize": "magnet",
+      "target": "gold",
+      "trafficId": "traffic-4"
+    },
+    {
+      "time": 24.566666666666553,
+      "type": "magnet",
+      "racer": "mint",
+      "lap": 1,
+      "s": 688.1489055962966,
+      "kmh": 98.57313869027031,
+      "outcome": "traffic completed the maneuver",
+      "prize": "magnet",
+      "target": "gold",
+      "trafficId": "traffic-4"
+    },
+    {
+      "time": 24.96666666666653,
+      "type": "contact",
+      "racer": "gold",
+      "lap": 1,
+      "s": 710.848740461223,
+      "kmh": 77.05952596390958,
+      "outcome": "solid contact with minibus",
+      "trafficId": "traffic-4"
+    },
+    {
+      "time": 25.66666666666649,
+      "type": "contact",
+      "racer": "gold",
+      "lap": 1,
+      "s": 726.6559163845079,
+      "kmh": 72.86369246793706,
+      "outcome": "solid contact with minibus",
+      "trafficId": "traffic-4"
+    },
+    {
+      "time": 26.56666666666644,
+      "type": "contact",
+      "racer": "mint",
+      "lap": 1,
+      "s": 737.3759891461375,
+      "kmh": 73.95178513171044,
+      "outcome": "solid contact with minibus",
+      "trafficId": "traffic-4"
+    },
+    {
+      "time": 27.2666666666664,
+      "type": "contact",
+      "racer": "mint",
+      "lap": 1,
+      "s": 752.9383002475714,
+      "kmh": 76.26266340520819,
+      "outcome": "solid contact with minibus",
+      "trafficId": "traffic-4"
+    },
+    {
+      "time": 28.766666666666314,
+      "type": "pickup",
+      "racer": "mint",
+      "lap": 1,
+      "s": 790.152638105288,
+      "kmh": 103.00313149508673,
+      "outcome": "first physical contact; one owner",
+      "giftId": "gift-1-5",
+      "giftX": 2.95401040262077,
+      "prize": "shield"
+    },
+    {
+      "time": 28.766666666666314,
+      "type": "shield",
+      "racer": "mint",
+      "lap": 1,
+      "s": 790.152638105288,
+      "kmh": 103.00313149508673,
+      "outcome": "one collision penalty protected for 3 s",
+      "giftId": "gift-1-5",
+      "prize": "shield"
+    },
+    {
+      "time": 30.133333333332903,
+      "type": "contact",
+      "racer": "rose",
+      "lap": 1,
+      "s": 800.7027150526362,
+      "kmh": 101.0235759528981,
+      "outcome": "solid contact with minibus",
+      "trafficId": "traffic-4"
+    },
+    {
+      "time": 30.7666666666662,
+      "type": "contact",
+      "racer": "lilac",
+      "lap": 1,
+      "s": 804.2206615713393,
+      "kmh": 106.09307289930621,
+      "outcome": "solid contact with minibus",
+      "trafficId": "traffic-4"
+    },
+    {
+      "time": 31.049999999999518,
+      "type": "shield",
+      "racer": "mint",
+      "lap": 1,
+      "s": 863.1636289495658,
+      "kmh": 120.74064800021723,
+      "outcome": "sphere absorbed one collision penalty; body remained solid",
+      "prize": "shield",
+      "trafficId": "traffic-5"
+    },
+    {
+      "time": 31.049999999999518,
+      "type": "contact",
+      "racer": "mint",
+      "lap": 1,
+      "s": 863.1636289495658,
+      "kmh": 120.74064800021723,
+      "outcome": "solid contact with delivery",
+      "trafficId": "traffic-5"
+    },
+    {
+      "time": 31.599999999999486,
+      "type": "lap",
+      "racer": "gold",
+      "lap": 2,
+      "s": 900.5250855411705,
+      "kmh": 120.37330906883271,
+      "outcome": "entered lap 2 without resetting state",
+      "place": 3
+    },
+    {
+      "time": 32.166666666666124,
+      "type": "lap",
+      "racer": "mint",
+      "lap": 2,
+      "s": 900.3126854435881,
+      "kmh": 119.97498645842627,
+      "outcome": "entered lap 2 without resetting state",
+      "place": 3
+    },
+    {
+      "time": 32.93333333333275,
+      "type": "contact",
+      "racer": "rose",
+      "lap": 1,
+      "s": 889.8571457616733,
+      "kmh": 112.70132804998974,
+      "outcome": "solid contact with delivery",
+      "trafficId": "traffic-5"
+    },
+    {
+      "time": 33.26666666666606,
+      "type": "lap",
+      "racer": "rose",
+      "lap": 2,
+      "s": 900.3669738346854,
+      "kmh": 117.23517164786465,
+      "outcome": "entered lap 2 without resetting state",
+      "place": 3
+    },
+    {
+      "time": 33.41666666666605,
+      "type": "contact",
+      "racer": "sky",
+      "lap": 1,
+      "s": 896.785712357081,
+      "kmh": 112.38285047689884,
+      "outcome": "solid contact with delivery",
+      "trafficId": "traffic-5"
+    },
+    {
+      "time": 33.53333333333271,
+      "type": "lap",
+      "racer": "sky",
+      "lap": 2,
+      "s": 900.4353648315055,
+      "kmh": 114.35725045456994,
+      "outcome": "entered lap 2 without resetting state",
+      "place": 3
+    },
+    {
+      "time": 33.66666666666604,
+      "type": "lap",
+      "racer": "lilac",
+      "lap": 2,
+      "s": 900.544408438582,
+      "kmh": 122.38438707312446,
+      "outcome": "entered lap 2 without resetting state",
+      "place": 3
+    },
+    {
+      "time": 33.7833333333327,
+      "type": "contact",
+      "racer": "lilac",
+      "lap": 2,
+      "s": 904.4841338218139,
+      "kmh": 97.45372419249986,
+      "outcome": "solid racer contact",
+      "target": "sky"
+    },
+    {
+      "time": 35.433333333332605,
+      "type": "pickup",
+      "racer": "gold",
+      "lap": 2,
+      "s": 1024.9383757307628,
+      "kmh": 118.494398166765,
+      "outcome": "first physical contact; one owner",
+      "giftId": "gift-2-1",
+      "giftX": -2.9305023971013724,
+      "prize": "magnet"
+    },
+    {
+      "time": 35.44999999999927,
+      "type": "magnet",
+      "racer": "gold",
+      "lap": 2,
+      "s": 1024.9383757307628,
+      "kmh": 118.494398166765,
+      "outcome": "warning: one-second indicator before maneuver",
+      "prize": "magnet",
+      "target": "mint",
+      "trafficId": "traffic-6"
+    },
+    {
+      "time": 36.43333333333255,
+      "type": "magnet",
+      "racer": "gold",
+      "lap": 2,
+      "s": 1058.4272769768704,
+      "kmh": 122.2419625184879,
+      "outcome": "traffic begins a fixed-zone maneuver",
+      "prize": "magnet",
+      "target": "mint",
+      "trafficId": "traffic-6"
+    },
+    {
+      "time": 37.43333333333249,
+      "type": "magnet",
+      "racer": "gold",
+      "lap": 2,
+      "s": 1092.7601932859989,
+      "kmh": 122.3881614275416,
+      "outcome": "traffic completed the maneuver",
+      "prize": "magnet",
+      "target": "mint",
+      "trafficId": "traffic-6"
+    },
+    {
+      "time": 39.366666666665715,
+      "type": "contact",
+      "racer": "mint",
+      "lap": 2,
+      "s": 1131.5528554795796,
+      "kmh": 56.85390099768238,
+      "outcome": "solid contact with compact",
+      "trafficId": "traffic-7"
+    },
+    {
+      "time": 40.066666666665675,
+      "type": "contact",
+      "racer": "mint",
+      "lap": 2,
+      "s": 1143.7336864895137,
+      "kmh": 67.02544451640127,
+      "outcome": "solid contact with compact",
+      "trafficId": "traffic-7"
+    },
+    {
+      "time": 41.433333333332264,
+      "type": "contact",
+      "racer": "rose",
+      "lap": 2,
+      "s": 1157.5154428941537,
+      "kmh": 52.278088657228906,
+      "outcome": "solid contact with compact",
+      "trafficId": "traffic-7"
+    },
+    {
+      "time": 41.933333333332236,
+      "type": "pickup",
+      "racer": "mint",
+      "lap": 2,
+      "s": 1184.4990113698839,
+      "kmh": 80.03608483132156,
+      "outcome": "first physical contact; one owner",
+      "giftId": "gift-2-2",
+      "giftX": 0.08951690278481689,
+      "prize": "shield"
+    },
+    {
+      "time": 41.933333333332236,
+      "type": "shield",
+      "racer": "mint",
+      "lap": 2,
+      "s": 1184.4990113698839,
+      "kmh": 80.03608483132156,
+      "outcome": "one collision penalty protected for 3 s",
+      "giftId": "gift-2-2",
+      "prize": "shield"
+    },
+    {
+      "time": 42.133333333332224,
+      "type": "contact",
+      "racer": "rose",
+      "lap": 2,
+      "s": 1166.3942870275598,
+      "kmh": 47.44601359763372,
+      "outcome": "solid contact with compact",
+      "trafficId": "traffic-7"
+    },
+    {
+      "time": 42.833333333332185,
+      "type": "contact",
+      "racer": "rose",
+      "lap": 2,
+      "s": 1175.0554948520382,
+      "kmh": 45.67645947985435,
+      "outcome": "solid contact with compact",
+      "trafficId": "traffic-7"
+    },
+    {
+      "time": 43.183333333332165,
+      "type": "contact",
+      "racer": "lilac",
+      "lap": 2,
+      "s": 1187.1585878011165,
+      "kmh": 77.89335334572233,
+      "outcome": "solid contact with icecream",
+      "trafficId": "traffic-6"
+    },
+    {
+      "time": 43.89999999999879,
+      "type": "contact",
+      "racer": "lilac",
+      "lap": 2,
+      "s": 1203.1653876747519,
+      "kmh": 79.14395130843992,
+      "outcome": "solid contact with icecream",
+      "trafficId": "traffic-6"
+    },
+    {
+      "time": 44.3333333333321,
+      "type": "contact",
+      "racer": "rose",
+      "lap": 2,
+      "s": 1198.8497225899798,
+      "kmh": 73.08059054960235,
+      "outcome": "solid contact with compact",
+      "trafficId": "traffic-7"
+    },
+    {
+      "time": 47.849999999998566,
+      "type": "contact",
+      "racer": "gold",
+      "lap": 2,
+      "s": 1404.5520336266982,
+      "kmh": 108.1050744663337,
+      "outcome": "solid contact with wagon",
+      "trafficId": "traffic-8"
+    },
+    {
+      "time": 48.516666666665195,
+      "type": "pickup",
+      "racer": "sky",
+      "lap": 2,
+      "s": 1354.8119255119518,
+      "kmh": 122.39898517237705,
+      "outcome": "first physical contact; one owner",
+      "giftId": "gift-2-3",
+      "giftX": 2.460168117727153,
+      "prize": "shield"
+    },
+    {
+      "time": 48.516666666665195,
+      "type": "shield",
+      "racer": "sky",
+      "lap": 2,
+      "s": 1354.8119255119518,
+      "kmh": 122.39898517237705,
+      "outcome": "one collision penalty protected for 3 s",
+      "giftId": "gift-2-3",
+      "prize": "shield"
+    },
+    {
+      "time": 49.98333333333178,
+      "type": "contact",
+      "racer": "mint",
+      "lap": 2,
+      "s": 1432.1651006000254,
+      "kmh": 99.03464313320042,
+      "outcome": "solid contact with wagon",
+      "trafficId": "traffic-8"
+    },
+    {
+      "time": 52.88333333333161,
+      "type": "pickup",
+      "racer": "mint",
+      "lap": 2,
+      "s": 1524.6249254589793,
+      "kmh": 122.35751481203009,
+      "outcome": "first physical contact; one owner",
+      "giftId": "gift-2-4",
+      "giftX": 0.23391521829180417,
+      "prize": "magnet"
+    },
+    {
+      "time": 54.899999999998165,
+      "type": "fallback",
+      "racer": "mint",
+      "lap": 2,
+      "s": 1589.3886012166531,
+      "kmh": 97.94267084507459,
+      "outcome": "magnet became a short blue thrust",
+      "prize": "magnet"
+    },
+    {
+      "time": 59.91666666666455,
+      "type": "pickup",
+      "racer": "sky",
+      "lap": 2,
+      "s": 1689.503584600702,
+      "kmh": 106.51224502322081,
+      "outcome": "first physical contact; one owner",
+      "giftId": "gift-2-5",
+      "giftX": 2.687520828912966,
+      "prize": "turbo"
+    },
+    {
+      "time": 59.91666666666455,
+      "type": "turbo",
+      "racer": "sky",
+      "lap": 2,
+      "s": 1689.503584600702,
+      "kmh": 106.51224502322081,
+      "outcome": "target speed +15% for 2.5 s",
+      "giftId": "gift-2-5",
+      "prize": "turbo"
+    },
+    {
+      "time": 60.94999999999782,
+      "type": "finish",
+      "racer": "gold",
+      "lap": 2,
+      "s": 1800.2043680865181,
+      "kmh": 120.41742931552093,
+      "outcome": "front bumper crossed 1800 m",
+      "place": 1
+    },
+    {
+      "time": 62.24999999999775,
+      "type": "finish",
+      "racer": "mint",
+      "lap": 2,
+      "s": 1800.4913941982143,
+      "kmh": 122.3911239325857,
+      "outcome": "front bumper crossed 1800 m",
+      "place": 2
+    },
+    {
+      "time": 62.96666666666437,
+      "type": "finish",
+      "racer": "sky",
+      "lap": 2,
+      "s": 1800.3798624617166,
+      "kmh": 126.40000938971102,
+      "outcome": "front bumper crossed 1800 m",
+      "place": 3
+    },
+    {
+      "time": 63.48333333333101,
+      "type": "finish",
+      "racer": "lilac",
+      "lap": 2,
+      "s": 1800.3997650001097,
+      "kmh": 122.39914659369231,
+      "outcome": "front bumper crossed 1800 m",
+      "place": 4
+    },
+    {
+      "time": 64.43333333333096,
+      "type": "finish",
+      "racer": "rose",
+      "lap": 2,
+      "s": 1800.1310436893027,
+      "kmh": 121.49205765668314,
+      "outcome": "front bumper crossed 1800 m",
+      "place": 5
+    }
+  ]
+}

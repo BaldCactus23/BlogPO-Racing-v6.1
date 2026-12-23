@@ -1,0 +1,4 @@
+
+> game-3d-app@0.0.0 check
+> tsc -b
+

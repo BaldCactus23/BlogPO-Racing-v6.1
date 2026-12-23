@@ -1,0 +1,111 @@
+{
+  "seed": 812,
+  "finish": {
+    "seed": 812,
+    "place": 1,
+    "time": 61.45165898928796,
+    "gap": 0,
+    "events": [
+      {
+        "time": 31.983333333332798,
+        "type": "lap",
+        "racer": "rose",
+        "lap": 2,
+        "s": 900.5428283999512,
+        "kmh": 122.39906805491381,
+        "outcome": "entered lap 2 without resetting state",
+        "place": 1
+      },
+      {
+        "time": 61.46666666666446,
+        "type": "finish",
+        "racer": "rose",
+        "lap": 2,
+        "s": 1800.5102570238892,
+        "kmh": 122.3990651664214,
+        "outcome": "front bumper crossed 1800 m",
+        "place": 1
+      }
+    ]
+  },
+  "cadence": [
+    {
+      "hz": 30,
+      "time": 61.45165898928796,
+      "s": 1800.5102570238892,
+      "kmh": 122.3990651664214
+    },
+    {
+      "hz": 60,
+      "time": 61.45165898928796,
+      "s": 1800.5102570238892,
+      "kmh": 122.3990651664214
+    },
+    {
+      "hz": 120,
+      "time": 61.45165898928796,
+      "s": 1800.5102570238892,
+      "kmh": 122.3990651664214
+    }
+  ],
+  "frames": [
+    {
+      "file": "clean-000-start.png",
+      "time": 0,
+      "s": 0,
+      "kmh": 0,
+      "lap": 1,
+      "place": 1
+    },
+    {
+      "file": "clean-2-seconds.png",
+      "time": 1.9999999999999978,
+      "s": 14.635073474648404,
+      "kmh": 51.010737165930074,
+      "lap": 1,
+      "place": 1
+    },
+    {
+      "file": "clean-5-seconds.png",
+      "time": 4.999999999999988,
+      "s": 83.07896343253013,
+      "kmh": 106.00234636609498,
+      "lap": 1,
+      "place": 1
+    },
+    {
+      "file": "clean-11_5-seconds.png",
+      "time": 11.500000000000151,
+      "s": 280.1145458605803,
+      "kmh": 83.14899786192474,
+      "lap": 1,
+      "place": 1
+    },
+    {
+      "file": "clean-15-seconds.png",
+      "time": 15.000000000000325,
+      "s": 374.4674328745574,
+      "kmh": 120.92031629471535,
+      "lap": 1,
+      "place": 1
+    },
+    {
+      "file": "clean-finish.png",
+      "time": 61.46666666666446,
+      "s": 1800.5102570238892,
+      "kmh": 122.3990651664214,
+      "lap": 2,
+      "place": 1
+    }
+  ],
+  "performance": {
+    "fps": 2.8042624790930244,
+    "calls": 65,
+    "triangles": 133546,
+    "geometries": 29,
+    "textures": 7,
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "pixelRatio": 1,
+    "quality": 1
+  }
+}
